@@ -1,6 +1,6 @@
 /* Laura Vitrac · effets propres au projet. Le socle gère ouverture, voile, en-tête, menu, boucles, mesures et la
    bibliothèque d'effets posée par attributs dans les pages. Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, etat, versObjet } from './socle/index.js?v=1';
+import { demarrer, etat, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -264,7 +264,7 @@ function aPropos() {
   if (!ST || !gsap || retour()) return;
   const ligne = $('.frise-ligne');
   if (ligne) {
-    const vertical = matchMedia('(max-width: 760px)').matches;
+    const vertical = true;
     gsap.fromTo(ligne, vertical ? { scaleY: 0 } : { scaleX: 0 }, { ...(vertical ? { scaleY: 1 } : { scaleX: 1 }), ease: 'none', scrollTrigger: { trigger: '.frise', start: 'top 80%', end: 'bottom 55%', scrub: true } });
     const etapes = $$('.frise-etape');
     gsap.set(etapes, { autoAlpha: 0, y: 14 });
@@ -289,6 +289,44 @@ function finalPages() {
   const t = $('.villes-trace'); if (t) gsap.set(t, { strokeDashoffset: 0 });
 }
 
+
+/* ---------- v2 : petites interactions ---------- */
+/* Ouverture de l'accueil : les tirages suivent un peu la souris (souris seulement), puis se reposent. */
+function tirageSouris() {
+  const table = $('.ouv-table');
+  if (!table || !gsap || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const t = $$('.ouv-t', table);
+  const prof = [14, 22, 9];
+  const qx = t.map((el) => gsap.quickTo(el, 'x', { duration: 0.9, ease: 'power3.out' }));
+  const qy = t.map((el) => gsap.quickTo(el, 'y', { duration: 0.9, ease: 'power3.out' }));
+  const ouv = table.closest('section');
+  ouv.addEventListener('pointermove', (e) => {
+    if (!document.documentElement.classList.contains('intro-finie') && etat.arrivee === 'intro') return;
+    const r = ouv.getBoundingClientRect();
+    const dx = (e.clientX - r.left) / r.width - 0.5, dy = (e.clientY - r.top) / r.height - 0.5;
+    t.forEach((el, i) => { qx[i](dx * prof[i]); qy[i](dy * prof[i]); });
+  });
+  ouv.addEventListener('pointerleave', () => t.forEach((el, i) => { qx[i](0); qy[i](0); }));
+}
+
+/* Réalisations : l'index mène à une fiche, même filtrée. */
+function indexReal() {
+  $$('[data-index-real] a').forEach((a) => a.addEventListener('click', () => {
+    const cible = document.getElementById(a.getAttribute('href').slice(1));
+    if (cible && cible.classList.contains('est-cachee')) $('[data-filtre="tout"]')?.click();
+  }, true));
+}
+
+/* Enseignement : les marques tombent sur la table, une à une. */
+function marques() {
+  const ul = $('.marques');
+  const ST = window.ScrollTrigger;
+  if (!ul || !gsap || !ST || retour()) return;
+  const lis = $$('li', ul);
+  gsap.set(lis, { y: -46, rotation: (i) => (i % 2 ? 10 : -12), autoAlpha: 0 });
+  ST.create({ trigger: ul, start: 'top 88%', once: true, onEnter: () => gsap.to(lis, { y: 0, rotation: 0, autoAlpha: 1, duration: 0.7, ease: 'bounce.out', stagger: 0.09 }) });
+}
+
 /* ---------- Démarrage ---------- */
 demarrer({
   preparer() {
@@ -299,6 +337,9 @@ demarrer({
     enseignement();
     aPropos();
     contact();
+    tirageSouris();
+    indexReal();
+    marques();
     if (window.siteProjet?.preparer) window.siteProjet.preparer();
   },
   /* Intro (moins de 3 s) : chambre noire, la lueur rouge s'allume, le nom apparaît puis glisse jusqu'au tirage
@@ -316,7 +357,7 @@ demarrer({
   },
   etatFinal() {
     if (!gsap) return;
-    gsap.set('.ouv-ligne, .ouv-texte > *, .ouv-t--1, .ouv-t--2, [data-pose]', { clearProps: 'transform,opacity,visibility' });
+    gsap.set('.ouv-ligne, .ouv-texte > *, .ouv-t--1, .ouv-t--2, [data-pose], .carte-lettre', { clearProps: 'transform,opacity,visibility' });
     finalMetiers();
     finalPages();
     if (moment.placer) moment.placer(false);
@@ -337,6 +378,7 @@ function ouverturePage(tl, t) {
       .fromTo('.ouv-t--1', { y: -60, rotation: -10, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.8 }, t - 0.1)
       .fromTo('.ouv-t--2', { y: -70, rotation: 12, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.8 }, t);
   }
+  if ($('.carte-lettre')) tl.fromTo('.carte-lettre', { y: 70, rotation: -3, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.9 }, t + 0.1);
   const poses = $$('[data-pose]');
   if (poses.length) tl.fromTo(poses, { y: -50, rotation: (i) => (i % 2 ? 9 : -9), opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.85, stagger: 0.12 }, t);
 }

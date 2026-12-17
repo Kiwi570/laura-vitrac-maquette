@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,15 +36,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'IBM Plex Mono';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F1EFEA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,45 +108,47 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv-contact" id="debut">
-  <div class="ouv-contact-texte conteneur">
+  <div class="ouv-contact-texte">
     <p class="surtitre" data-anime>Contact</p>
-    <h1 class="titre-geant" data-anime="lettres">De vous à moi</h1>
-    <div class="ouv-contact-bas">
-      <p class="ouv-contact-intro" data-anime>Un projet, une question, une intervention en école : écrivez-moi.</p>
-      <p data-anime class="ouv-contact-actions"><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>Votre message</a><a class="bouton bouton--contour" href="mailto:contact@lauravitrac.fr">Écrire directement</a></p>
-      <p class="ouv-info" data-info-cle data-anime>contact@lauravitrac.fr</p>
-    </div>
+    <h1 class="ouv-contact-titre" data-anime="lignes">De vous à moi</h1>
+    <p class="ouv-contact-intro masque-ecran-bas" data-anime>Un projet, une question, une intervention en école : écrivez-moi.</p>
+    <p data-anime class="ouv-contact-actions"><a class="bouton" href="mailto:contact@lauravitrac.fr" data-action-principale data-survol="magnetique">Écrire directement</a></p>
+    <p class="ouv-info" data-info-cle data-anime>contact@lauravitrac.fr</p>
   </div>
-  <figure class="media ouv-contact-media" data-grok data-prioritaire data-fx="zoom" data-iris-centre style="--cadrage:50% 55%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/atelier-bureau-mobile-640.webp 640w, /assets/images/grok/atelier-bureau-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/grok/atelier-bureau-1280.webp" srcset="/assets/images/grok/atelier-bureau-640.webp 640w, /assets/images/grok/atelier-bureau-1280.webp 1280w, /assets/images/grok/atelier-bureau-1920.webp 1920w" sizes="100vw" alt="Bureau vu de haut : stylo plume, tirages retournés et loupe" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  <div class="ouv-contact-bureau" id="formulaire">
+    <figure class="media ouv-contact-media" data-grok data-prioritaire data-fx="parallaxe" data-iris-centre style="--cadrage:78% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/atelier-bureau-mobile-640.webp 640w, /assets/images/grok/atelier-bureau-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/atelier-bureau-1280.webp" srcset="/assets/images/grok/atelier-bureau-640.webp 640w, /assets/images/grok/atelier-bureau-1280.webp 1280w, /assets/images/grok/atelier-bureau-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Bureau vu de haut : stylo plume, tirages retournés et loupe" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-</section>
-<section class="contact-corps conteneur" id="formulaire">
+    <div class="carte-lettre" data-effet="lettre" data-anime="gsap" data-superpose>
   <form data-formulaire class="formulaire" action="#" novalidate>
-    <h2 data-anime="lignes">Votre message</h2>
-    <div class="champs-duo">
-      <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
-      <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+      <h2 class="carte-lettre-titre">Votre message</h2>
+      <div class="champs-duo">
+        <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+      </div>
+      <div class="champs-duo">
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="f-sujet">Votre demande</label>
+        <select id="f-sujet" name="sujet">
+          <option value="conseil">Un projet de communication</option>
+          <option value="diagnostic">Un diagnostic</option>
+          <option value="enseignement">Une intervention en école</option>
+          <option value="autre">Autre chose</option>
+        </select></div>
+      <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
+      <button type="submit" class="bouton">Envoyer le message</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
     </div>
-    <div class="champs-duo">
-      <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="champ"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
-    </div>
-    <div class="champ"><label for="f-sujet">Votre demande</label>
-      <select id="f-sujet" name="sujet">
-        <option value="conseil">Un projet de communication</option>
-        <option value="diagnostic">Un diagnostic</option>
-        <option value="enseignement">Une intervention en école</option>
-        <option value="autre">Autre chose</option>
-      </select></div>
-    <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
-    <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
-    <button type="submit" class="bouton">Envoyer le message</button>
-    <p data-message-envoi role="status" tabindex="-1" hidden></p>
-  </form>
-  <aside class="contact-cote">
+  </div>
+</section>
+<section class="contact-corps conteneur" id="ailleurs">
+  <div class="contact-cote">
     <blockquote class="contact-citation"><p data-anime="lignes">Il n&#39;y a pas de hasard. Il n&#39;y a que des rendez-vous.</p></blockquote>
     <div class="villes" data-visuel>
       <h2 class="villes-titre" data-anime>Entre Bordeaux et Paris</h2>
@@ -160,7 +162,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>Basée entre les deux villes, j&#39;accompagne des entreprises à Bordeaux comme à Paris.</p>
     </div>
     <p class="contact-reseaux" data-anime><a class="lien-fleche" href="https://fr.linkedin.com/in/laura-vitrac-131a87127" target="_blank" rel="noopener">LinkedIn</a> <a class="lien-fleche" href="https://www.instagram.com/laura_vitrac" target="_blank" rel="noopener">Instagram</a></p>
-  </aside>
+  </div>
 </section>
 <section class="confidentialite conteneur" id="confidentialite" data-sans-visuel data-sans-effet>
   <p>La politique de confidentialité sera fournie par Laura Vitrac avant la mise en ligne.</p>

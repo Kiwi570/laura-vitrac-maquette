@@ -73,7 +73,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-16T21:34:43+01:00",
-          "fin": "",
+          "fin": "2026-12-16T21:34:47+01:00",
           "horloge": true
         },
         {
@@ -88,6 +88,13 @@
           "budget": 0,
           "debut": "2026-12-16T19:53:41+01:00",
           "fin": "2026-12-16T20:02:32+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : revue complète et ajustements",
+          "budget": 0,
+          "debut": "2026-12-16T21:56:27+01:00",
+          "fin": "",
           "horloge": true
         }
       ],
@@ -118,8 +125,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 17,
-        "passes": 10,
-        "minutesDePasses": 66,
+        "passes": 11,
+        "minutesDePasses": 87,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -286,6 +293,19 @@
             "aRegarder": 12,
             "statut": "complet",
             "parControle": {}
+          },
+          {
+            "id": "20261216-213507-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-16T21:35:07+01:00",
+            "fin": "2026-12-16T21:55:52+01:00",
+            "minutes": 20.8,
+            "echecs": 0,
+            "aRegarder": 24,
+            "statut": "INCOMPLET",
+            "parControle": {}
           }
         ],
         "echecsPremierRapide": 44,
@@ -301,6 +321,66 @@
             "débordement horizontal": 1,
             "ne tient pas dans l’écran": 5
           }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 0,
+        "passes": 2,
+        "minutesDePasses": 24,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261216-215742-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-16T21:57:42+01:00",
+            "fin": "2026-12-16T22:15:14+01:00",
+            "minutes": 17.5,
+            "echecs": 0,
+            "aRegarder": 23,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261216-221524-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "mesures,ecran",
+            "debut": "2026-12-16T22:15:24+01:00",
+            "fin": "2026-12-16T22:21:28+01:00",
+            "minutes": 6.1,
+            "echecs": 0,
+            "aRegarder": 21,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261216-215742-standard",
+          "echecs": 0,
+          "parControle": {}
         }
       },
       "effetsRetires": [],

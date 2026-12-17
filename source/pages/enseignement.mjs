@@ -26,7 +26,7 @@ export default (c) => {
   <div class="ouv-ens-texte">
     <p class="surtitre" data-anime>${c.t('enseignement.surtitre')}</p>
     <h1 data-anime="lignes">${c.t('enseignement.titre')}</h1>
-    <p class="ouv-ens-chiffre" data-anime aria-hidden="true">${c.t('enseignement.chiffre')}</p>
+    <p class="ouv-ens-chiffre" data-anime aria-hidden="true" data-effet="heures"><span data-compteur="1500">1 500</span> h</p>
     <p class="ouv-ens-legende" data-anime>${c.t('enseignement.chiffreLegende')}</p>
     <p class="ouv-ens-intro masque-ecran-bas" data-anime>${c.t('enseignement.texte')}</p>
     <p data-anime class="ouv-ens-actions">${c.lien('contact', { params: 'sujet=enseignement', classe: 'bouton', texte: c.t('enseignement.action'), attrs: 'data-action-principale data-survol="magnetique"' })}<span class="ouv-info" data-info-cle>${c.t('enseignement.info')}</span></p>
@@ -80,7 +80,8 @@ export default (c) => {
   <ol class="emploi" data-anime="cascade" data-visuel>
     ${c.donnees.iseg.map((m) => html`<li><span class="emploi-niveau">${m.niveau}</span><span class="emploi-matiere">${m.matiere}</span></li>`)}
   </ol>
-  <p class="matieres-coach" data-anime>${c.t('enseignement.coach')}</p>
+  <p class="matieres-coach" data-anime>${c.t('enseignement.coachIntro')}</p>
+  <ul class="marques" data-effet="marques">${['Coosto', 'Meetic', 'JCDecaux', 'Lacoste', 'Coca-Cola', 'Bernard Magrez', 'Microsoft'].map((m, i) => html`<li style="--i:${i}">${m}</li>`)}</ul>
   <p class="matieres-coach" data-anime>${c.t('enseignement.coach2')}</p>
 </section>
 

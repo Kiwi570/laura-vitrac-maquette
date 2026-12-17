@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,15 +36,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'IBM Plex Mono';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F1EFEA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -111,7 +111,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="ouv-ens-texte">
     <p class="surtitre" data-anime>Intervenante en enseignement supérieur</p>
     <h1 data-anime="lignes">Transmettre</h1>
-    <p class="ouv-ens-chiffre" data-anime aria-hidden="true">1 500 h</p>
+    <p class="ouv-ens-chiffre" data-anime aria-hidden="true" data-effet="heures"><span data-compteur="1500">1 500</span> h</p>
     <p class="ouv-ens-legende" data-anime>+ de 1 500 heures d&#39;enseignement</p>
     <p class="ouv-ens-intro masque-ecran-bas" data-anime>Depuis plusieurs années, j&#39;interviens dans des établissements d&#39;enseignement supérieur, très heureuse de partager les savoirs et d&#39;accompagner des étudiants engagés.</p>
     <p data-anime class="ouv-ens-actions"><a href="/contact?sujet=enseignement" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Proposer une intervention</a><span class="ouv-info" data-info-cle>ISEG depuis 2021 · ISIC depuis 2022</span></p>
@@ -199,7 +199,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <ol class="emploi" data-anime="cascade" data-visuel>
     <li><span class="emploi-niveau">Bachelor 1</span><span class="emploi-matiere">Outils de veille</span></li><li><span class="emploi-niveau">Master 1</span><span class="emploi-matiere">Performance marketing</span></li><li><span class="emploi-niveau">Master 1</span><span class="emploi-matiere">Planning stratégique</span></li><li><span class="emploi-niveau">Master 2</span><span class="emploi-matiere">Prospective</span></li>
   </ol>
-  <p class="matieres-coach" data-anime>Coach des business games, des project weeks et des workshops avec des marques : Coosto, Meetic, JCDecaux, Lacoste, Coca-Cola, Bernard Magrez, Microsoft…</p>
+  <p class="matieres-coach" data-anime>Coach des business games, des project weeks et des workshops avec les marques, entre autres :</p>
+  <ul class="marques" data-effet="marques"><li style="--i:0">Coosto</li><li style="--i:1">Meetic</li><li style="--i:2">JCDecaux</li><li style="--i:3">Lacoste</li><li style="--i:4">Coca-Cola</li><li style="--i:5">Bernard Magrez</li><li style="--i:6">Microsoft</li></ul>
   <p class="matieres-coach" data-anime>Coach des projets entrepreneuriaux en Master 1 et Master 2.</p>
 </section>
 <section class="fin-carte conteneur" id="fin">

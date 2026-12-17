@@ -38,6 +38,9 @@ export default (c) => {
     <button type="button" class="filtre" data-filtre="conseil" aria-pressed="false">${c.t('realisations.conseil')} <span>${R.filter((r) => r.type === 'conseil').length}</span></button>
     <button type="button" class="filtre" data-filtre="marketing" aria-pressed="false">${c.t('realisations.marketing')} <span>${R.filter((r) => r.type === 'marketing').length}</span></button>
   </div>
+  <nav class="index-real" aria-label="Aller à une réalisation" data-index-real>
+    ${R.map((r) => html`<a class="index-real-lien" href="#${r.id}" data-sans-transition><span class="index-real-annees">${r.annees}</span>${r.client}</a>`)}
+  </nav>
   <div class="fiches" data-fiches>
     ${pleines.map((r, i) => html`<article class="fiche fiche--${r.tirages.length >= 3 ? 'large' : r.tirages.length ? 'duo' : 'planches'} ${i % 2 ? 'fiche--inverse' : ''}" id="${r.id}" data-type="${r.type}">
       <header class="fiche-tete">

@@ -107,7 +107,11 @@
       "m3t": "Prise de parole en public, planning stratégique, performance marketing, prospective.",
       "m4": "Écriture et photographie",
       "m4t": "Les Aurores Nocturnes, un projet de textes et de photographies de nuit, depuis 2020.",
-      "voir": "En savoir plus"
+      "voir": "En savoir plus",
+      "voir1": "Voir les missions",
+      "voir2": "Voir les postes",
+      "voir3": "Voir l'enseignement",
+      "voir4": "Découvrir le projet"
     },
     "services": {
       "titre": "Ce que je fais pour vous",
@@ -184,7 +188,8 @@
     "amphiTexte": "À l'université, j'accompagne chaque année une promotion de Licence 3 dans une matière essentielle pour s'exprimer pleinement : la prise de parole en public.",
     "amphiLegende": "Une place par étudiant : 150 par an, 129 heures de septembre à décembre.",
     "matieres": "À l'ISEG, du Bachelor au Master",
-    "coach": "Coach des business games, des project weeks et des workshops avec des marques : Coosto, Meetic, JCDecaux, Lacoste, Coca-Cola, Bernard Magrez, Microsoft…",
+    "coach": "Coach des business games, des project weeks et des workshops avec des marques.",
+    "coachIntro": "Coach des business games, des project weeks et des workshops avec les marques, entre autres :",
     "coach2": "Coach des projets entrepreneuriaux en Master 1 et Master 2.",
     "fin": "Une école, un module, un workshop ?",
     "finTexte": "Je construis des interventions sur la prise de parole, le planning stratégique et la performance marketing.",

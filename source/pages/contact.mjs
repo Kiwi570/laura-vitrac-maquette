@@ -6,42 +6,44 @@ export const page = { cle: 'contact', fichier: 'contact', imagePartage: 'grok/at
 
 export default (c) => html`
 <section class="ouv-contact" id="debut">
-  <div class="ouv-contact-texte conteneur">
+  <div class="ouv-contact-texte">
     <p class="surtitre" data-anime>${c.t('contact.surtitre')}</p>
-    <h1 class="titre-geant" data-anime="lettres">${c.t('contact.titre')}</h1>
-    <div class="ouv-contact-bas">
-      <p class="ouv-contact-intro" data-anime>${c.t('contact.texte')}</p>
-      <p data-anime class="ouv-contact-actions"><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>${c.t('contact.formTitre')}</a><a class="bouton bouton--contour" href="mailto:${c.site.contact.email}">${c.t('contact.ecrire')}</a></p>
-      <p class="ouv-info" data-info-cle data-anime>${c.t('contact.info')}</p>
+    <h1 class="ouv-contact-titre" data-anime="lignes">${c.t('contact.titre')}</h1>
+    <p class="ouv-contact-intro masque-ecran-bas" data-anime>${c.t('contact.texte')}</p>
+    <p data-anime class="ouv-contact-actions"><a class="bouton" href="mailto:${c.site.contact.email}" data-action-principale data-survol="magnetique">${c.t('contact.ecrire')}</a></p>
+    <p class="ouv-info" data-info-cle data-anime>${c.t('contact.info')}</p>
+  </div>
+  <div class="ouv-contact-bureau" id="formulaire">
+    ${c.media({ nom: 'grok/atelier-bureau', alt: c.s('contact.altBureau'), priorite: true, classe: 'ouv-contact-media', sizes: '(max-width: 760px) 100vw, 55vw', cadrage: '78% 50%', attrs: 'data-fx="parallaxe" data-iris-centre' })}
+    <div class="carte-lettre" data-effet="lettre" data-anime="gsap" data-superpose>
+  <form data-formulaire class="formulaire" action="#" novalidate>
+      <h2 class="carte-lettre-titre">${c.t('contact.formTitre')}</h2>
+      <div class="champs-duo">
+        <div class="champ"><label for="f-prenom">${c.t('contact.prenom')}</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="f-nom">${c.t('contact.nom')}</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+      </div>
+      <div class="champs-duo">
+        <div class="champ"><label for="f-email">${c.t('contact.email')}</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">${c.t('contact.tel')}</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="champ"><label for="f-sujet">${c.t('contact.sujet')}</label>
+        <select id="f-sujet" name="sujet">
+          <option value="conseil">${c.t('contact.sujetConseil')}</option>
+          <option value="diagnostic">${c.t('contact.sujetDiagnostic')}</option>
+          <option value="enseignement">${c.t('contact.sujetEnseignement')}</option>
+          <option value="autre">${c.t('contact.sujetAutre')}</option>
+        </select></div>
+      <div class="champ"><label for="f-message">${c.t('contact.message')}</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
+      <p class="mention-donnees">${c.tb('contact.donnees')}</p>
+      <button type="submit" class="bouton">${c.t('contact.envoyer')}</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
     </div>
   </div>
-  ${c.media({ nom: 'grok/atelier-bureau', alt: c.s('contact.altBureau'), priorite: true, classe: 'ouv-contact-media', sizes: '100vw', cadrage: '50% 55%', attrs: 'data-fx="zoom" data-iris-centre' })}
 </section>
 
-<section class="contact-corps conteneur" id="formulaire">
-  <form data-formulaire class="formulaire" action="#" novalidate>
-    <h2 data-anime="lignes">${c.t('contact.formTitre')}</h2>
-    <div class="champs-duo">
-      <div class="champ"><label for="f-prenom">${c.t('contact.prenom')}</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
-      <div class="champ"><label for="f-nom">${c.t('contact.nom')}</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
-    </div>
-    <div class="champs-duo">
-      <div class="champ"><label for="f-email">${c.t('contact.email')}</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="champ"><label for="f-tel">${c.t('contact.tel')}</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
-    </div>
-    <div class="champ"><label for="f-sujet">${c.t('contact.sujet')}</label>
-      <select id="f-sujet" name="sujet">
-        <option value="conseil">${c.t('contact.sujetConseil')}</option>
-        <option value="diagnostic">${c.t('contact.sujetDiagnostic')}</option>
-        <option value="enseignement">${c.t('contact.sujetEnseignement')}</option>
-        <option value="autre">${c.t('contact.sujetAutre')}</option>
-      </select></div>
-    <div class="champ"><label for="f-message">${c.t('contact.message')}</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
-    <p class="mention-donnees">${c.tb('contact.donnees')}</p>
-    <button type="submit" class="bouton">${c.t('contact.envoyer')}</button>
-    <p data-message-envoi role="status" tabindex="-1" hidden></p>
-  </form>
-  <aside class="contact-cote">
+<section class="contact-corps conteneur" id="ailleurs">
+  <div class="contact-cote">
     <blockquote class="contact-citation"><p data-anime="lignes">${c.t('contact.citation')}</p></blockquote>
     <div class="villes" data-visuel>
       <h2 class="villes-titre" data-anime>${c.t('contact.villesTitre')}</h2>
@@ -55,7 +57,7 @@ export default (c) => html`
       <p data-anime>${c.t('contact.villesTexte')}</p>
     </div>
     <p class="contact-reseaux" data-anime><a class="lien-fleche" href="${c.site.contact.linkedin}" target="_blank" rel="noopener">LinkedIn</a> <a class="lien-fleche" href="${c.site.contact.instagram}" target="_blank" rel="noopener">Instagram</a></p>
-  </aside>
+  </div>
 </section>
 
 <section class="confidentialite conteneur" id="confidentialite" data-sans-visuel data-sans-effet>

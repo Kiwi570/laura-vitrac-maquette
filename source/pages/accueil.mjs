@@ -100,10 +100,10 @@ export default (c) => {
     <p data-anime class="masque-ecran-tres-bas">${c.t('accueil.metiers.texte')}</p>
   </header>
   <ul class="metiers-liste" data-effet="distribuer">
-    <li class="metier">${tirage(c, 'tirage-bassins', "Un enfant de dos devant les bassins d'une pisciculture", "Caviar d'Aquitaine", 'metier-t')}<h3>${c.t('accueil.metiers.m1')}</h3><p>${c.t('accueil.metiers.m1t')}</p>${c.lien('realisations', { texte: c.t('accueil.metiers.voir'), classe: 'lien-fleche' })}</li>
-    <li class="metier">${tirage(c, 'tirage-mini', "Lancement d'une BMW devant les invités d'une soirée", 'Bayern Automobiles', 'metier-t')}<h3>${c.t('accueil.metiers.m2')}</h3><p>${c.t('accueil.metiers.m2t')}</p>${c.lien('realisations', { ancre: 'cheops-technology', texte: c.t('accueil.metiers.voir'), classe: 'lien-fleche' })}</li>
-    <li class="metier">${tirage(c, 'grok/micro-pupitre', c.s('enseignement.altMicro'), 'Enseignement', 'metier-t')}<h3>${c.t('accueil.metiers.m3')}</h3><p>${c.t('accueil.metiers.m3t')}</p>${c.lien('enseignement', { texte: c.t('accueil.metiers.voir'), classe: 'lien-fleche' })}</li>
-    <li class="metier">${tirage(c, 'tirage-coeur', 'Un cœur de papier sur le bitume, deux baskets blanches', 'Les Aurores Nocturnes', 'metier-t')}<h3>${c.t('accueil.metiers.m4')}</h3><p>${c.t('accueil.metiers.m4t')}</p>${c.lien('a-propos', { ancre: 'aurores', texte: c.t('accueil.metiers.voir'), classe: 'lien-fleche' })}</li>
+    <li class="metier">${tirage(c, 'tirage-bassins', "Un enfant de dos devant les bassins d'une pisciculture", "Caviar d'Aquitaine", 'metier-t')}<h3>${c.t('accueil.metiers.m1')}</h3><p>${c.t('accueil.metiers.m1t')}</p>${c.lien('realisations', { params: 'filtre=conseil', texte: c.t('accueil.metiers.voir1'), classe: 'lien-fleche' })}</li>
+    <li class="metier">${tirage(c, 'tirage-mini', "Lancement d'une BMW devant les invités d'une soirée", 'Bayern Automobiles', 'metier-t')}<h3>${c.t('accueil.metiers.m2')}</h3><p>${c.t('accueil.metiers.m2t')}</p>${c.lien('realisations', { params: 'filtre=marketing', texte: c.t('accueil.metiers.voir2'), classe: 'lien-fleche' })}</li>
+    <li class="metier">${tirage(c, 'grok/micro-pupitre', c.s('enseignement.altMicro'), 'Enseignement', 'metier-t')}<h3>${c.t('accueil.metiers.m3')}</h3><p>${c.t('accueil.metiers.m3t')}</p>${c.lien('enseignement', { texte: c.t('accueil.metiers.voir3'), classe: 'lien-fleche' })}</li>
+    <li class="metier">${tirage(c, 'tirage-coeur', 'Un cœur de papier sur le bitume, deux baskets blanches', 'Les Aurores Nocturnes', 'metier-t')}<h3>${c.t('accueil.metiers.m4')}</h3><p>${c.t('accueil.metiers.m4t')}</p>${c.lien('a-propos', { ancre: 'aurores', texte: c.t('accueil.metiers.voir4'), classe: 'lien-fleche' })}</li>
   </ul>
 </section>
 

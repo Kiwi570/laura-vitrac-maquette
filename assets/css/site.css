@@ -530,3 +530,97 @@ html.js:not(.secours):not([data-arrivee="retour"]) .service:not(.vu) .entoure { 
 }
 @media (max-height: 500px) { .verso-lignes { display: none; } .verso-annees { font-size: .8rem; } }
 @media (max-width: 760px) { .mots-t { width: 52%; } }
+
+/* ===== v2 ===== */
+/* La couleur revient au survol d'un tirage (souris) : la photo noir et blanc reprend ses couleurs. */
+@media (hover: hover) and (pointer: fine) {
+  .tirage .media img, .recto-photo img { transition: filter .7s var(--courbe); }
+  .tirage:hover .media img, .carte-tirage-bouton:hover .recto-photo img, .carte-tirage-bouton:focus-visible .recto-photo img { filter: none; }
+  .tirage { transition: box-shadow .4s var(--courbe); }
+  .tirage:hover { box-shadow: 0 2px 4px rgba(22, 21, 20, .2), 0 26px 50px rgba(22, 21, 20, .3); }
+  .carte-tirage-bouton:hover .face.recto { box-shadow: 0 2px 4px rgba(0,0,0,.4), 0 34px 70px rgba(0,0,0,.6); }
+}
+
+/* Réalisations : index des clients. */
+.index-real { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: -8px 0 clamp(40px, 6vw, 72px); padding-top: 18px; border-top: 1px solid var(--ligne); }
+.index-real-lien { display: inline-flex; align-items: baseline; gap: .55em; min-height: 44px; padding: 10px 14px; background: var(--argent); text-decoration: none; font: 400 1.02rem/1.2 var(--police-titres); transition: background .3s, color .3s; }
+.index-real-annees { font: 400 .8rem/1 var(--police-mono); color: var(--rouge); }
+.index-real-lien:hover { background: var(--encre); color: var(--papier); }
+.index-real-lien:hover .index-real-annees { color: var(--rouge-clair); }
+
+/* Enseignement : les marques posées comme des étiquettes. */
+.marques { list-style: none; margin: 0 0 1.4em; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.marques li { font: 400 clamp(1.2rem, 1rem + .7vw, 1.6rem)/1 var(--police-titres); padding: .55em .8em .5em; background: var(--papier); border: 1.5px solid var(--encre); }
+.marques li:nth-child(odd) { rotate: -1.5deg; } .marques li:nth-child(even) { rotate: 1.2deg; }
+
+/* Contact : la lettre posée sur le bureau, dans le premier écran. */
+.ouv-contact { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(20px, 4vw, 64px); align-items: center; min-height: 100svh; padding: calc(var(--entete-h) + 20px) var(--gouttiere) 28px; }
+.ouv-contact-titre { font-size: clamp(3rem, min(7.4vw, 15vh), 7.6rem); line-height: .92; letter-spacing: -.02em; margin-bottom: .3em; }
+.ouv-contact-intro { max-width: 30em; font-size: 1.08rem; }
+.ouv-contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+.ouv-contact-bureau { position: relative; display: grid; align-items: center; justify-items: start; min-height: min(84svh, 760px); }
+.ouv-contact-media { position: absolute !important; inset: 0 0 0 22%; height: auto !important; border-radius: 0; margin: 0 !important; }
+.carte-lettre { position: relative; z-index: 1; width: min(520px, 86%); background: #FBFAF7; padding: clamp(20px, 2.4vw, 32px); box-shadow: 0 2px 4px rgba(22,21,20,.18), 0 30px 70px rgba(22,21,20,.32); }
+.carte-lettre .formulaire { margin: 0; }
+.carte-lettre-titre { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); margin-bottom: .6em; }
+.carte-lettre .champ { margin-bottom: 12px; }
+.carte-lettre .champ input, .carte-lettre .champ select { min-height: 44px; padding-block: 8px; }
+.carte-lettre textarea { min-height: 96px; }
+.contact-corps { display: block; padding-block: clamp(56px, 8vw, 110px); }
+.contact-cote { position: static; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: center; }
+.contact-cote .contact-reseaux { grid-column: 1; margin: 0; }
+@media (max-height: 820px) and (min-width: 761px) {
+  .ouv-contact-titre { font-size: clamp(2.8rem, 12vh, 6rem); }
+  .carte-lettre { padding: 18px 22px; }
+  .carte-lettre .champ { margin-bottom: 8px; }
+  .carte-lettre .champ label { font-size: .95rem; }
+  .carte-lettre textarea { min-height: 72px; height: 72px; }
+  .carte-lettre .mention-donnees { margin-bottom: 8px; }
+  .carte-lettre-titre { margin-bottom: .3em; }
+}
+@media (max-width: 760px) {
+  .ouv-contact { grid-template-columns: minmax(0, 1fr); align-content: start; min-height: 0; padding-top: calc(var(--entete-h) + 14px); }
+  .ouv-contact-titre { font-size: clamp(2.6rem, 13vw, 3.6rem); }
+  .ouv-contact-bureau { min-height: 0; display: block; }
+  .ouv-contact-media { position: relative !important; inset: auto; height: 34svh !important; margin: 0 calc(-1 * var(--gouttiere)) !important; }
+  .carte-lettre { width: auto; margin-top: -40px; }
+  .contact-cote { grid-template-columns: minmax(0, 1fr); }
+  .marques li { font-size: 1.15rem; }
+}
+@media (max-height: 500px) {
+  .ouv-contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; padding-top: calc(var(--entete-h) + 6px); }
+  .ouv-contact-titre { font-size: 2.4rem; }
+  .ouv-contact-bureau { min-height: 0; }
+  .ouv-contact-media { position: relative !important; inset: auto; height: 50svh !important; }
+  .carte-lettre { margin-top: 12px; width: 100%; }
+}
+
+/* À propos : le parcours en frise verticale, les étapes de part et d'autre du trait. */
+@media (min-width: 761px) {
+  .frise { max-width: 980px; margin-inline: auto; }
+  .frise-ligne { left: 50%; right: auto; top: 0; bottom: 0; width: 2px; height: auto; transform-origin: 50% 0; translate: -1px 0; }
+  .frise-liste { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .frise-etape { width: 50%; padding: 0 44px 18px 0; text-align: right; }
+  .frise-etape:nth-child(even) { margin-left: 50%; padding: 0 0 18px 44px; text-align: left; }
+  .frise-etape::before { left: auto; right: -8px; top: 4px; }
+  .frise-etape:nth-child(even)::before { right: auto; left: -8px; }
+  .frise-etape:nth-child(n+6) { margin-top: 0; }
+}
+
+/* Tablette (761 à 1100 px) : textes en une colonne, l'accueil empilé. */
+@media (max-width: 1100px) {
+  .ouv-real-bas { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 761px) and (max-width: 1000px) and (min-height: 700px) {
+  .ouv { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 12px; }
+  .ouv-texte { max-width: 40rem; }
+  .ouv-table { height: 40svh; min-height: 320px; }
+  .ouv-t { width: 34%; } .ouv-t--1 { width: 40%; left: 8%; } .ouv-t--2 { right: 8%; } .ouv-t--3 { left: 32%; width: 32%; }
+}
+.champ input, .champ select, .champ textarea { width: 100%; min-width: 0; }
+@media (min-width: 761px) and (max-width: 1000px) {
+  .ouv-contact { grid-template-columns: minmax(0, 1fr); min-height: 0; align-items: start; }
+  .ouv-contact-bureau { min-height: 0; padding: 40px 0; justify-items: center; }
+  .ouv-contact-media { inset: 0; }
+}
+@media (max-width: 760px) { .carte-lettre { margin-top: 14px; } }

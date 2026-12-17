@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,15 +36,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'IBM Plex Mono';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F1EFEA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -339,7 +339,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   <figcaption class="tirage-legende">Caviar d&#39;Aquitaine</figcaption>
-</figure><h3>Consultante en communication et marketing</h3><p>Diagnostic, stratégie, réseaux sociaux, newsletters et événements, pour les entreprises de Bordeaux et de Paris.</p><a href="/realisations" class="lien-fleche" data-libelle="Réalisations">En savoir plus</a></li>
+</figure><h3>Consultante en communication et marketing</h3><p>Diagnostic, stratégie, réseaux sociaux, newsletters et événements, pour les entreprises de Bordeaux et de Paris.</p><a href="/realisations?filtre=conseil" class="lien-fleche" data-libelle="Réalisations">Voir les missions</a></li>
     <li class="metier"><figure class="tirage metier-t">
   <figure class="media tirage-photo" style="--cadrage:50% 50%">
   <picture>
@@ -347,7 +347,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   <figcaption class="tirage-legende">Bayern Automobiles</figcaption>
-</figure><h3>Responsable marketing</h3><p>Cheops Technology et Bayern Automobiles : équipes, budgets, partenaires et événements.</p><a href="/realisations#cheops-technology" class="lien-fleche" data-libelle="Réalisations">En savoir plus</a></li>
+</figure><h3>Responsable marketing</h3><p>Cheops Technology et Bayern Automobiles : équipes, budgets, partenaires et événements.</p><a href="/realisations?filtre=marketing" class="lien-fleche" data-libelle="Réalisations">Voir les postes</a></li>
     <li class="metier"><figure class="tirage metier-t">
   <figure class="media tirage-photo" data-grok style="--cadrage:50% 50%">
   <picture>
@@ -355,7 +355,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <figcaption class="tirage-legende">Enseignement</figcaption>
-</figure><h3>Intervenante en enseignement supérieur</h3><p>Prise de parole en public, planning stratégique, performance marketing, prospective.</p><a href="/enseignement" class="lien-fleche" data-libelle="Enseignement">En savoir plus</a></li>
+</figure><h3>Intervenante en enseignement supérieur</h3><p>Prise de parole en public, planning stratégique, performance marketing, prospective.</p><a href="/enseignement" class="lien-fleche" data-libelle="Enseignement">Voir l&#39;enseignement</a></li>
     <li class="metier"><figure class="tirage metier-t">
   <figure class="media tirage-photo" style="--cadrage:50% 50%">
   <picture>
@@ -363,7 +363,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   <figcaption class="tirage-legende">Les Aurores Nocturnes</figcaption>
-</figure><h3>Écriture et photographie</h3><p>Les Aurores Nocturnes, un projet de textes et de photographies de nuit, depuis 2020.</p><a href="/a-propos#aurores" class="lien-fleche" data-libelle="À propos">En savoir plus</a></li>
+</figure><h3>Écriture et photographie</h3><p>Les Aurores Nocturnes, un projet de textes et de photographies de nuit, depuis 2020.</p><a href="/a-propos#aurores" class="lien-fleche" data-libelle="À propos">Découvrir le projet</a></li>
   </ul>
 </section>
 <section class="services fond-argent" id="services">
