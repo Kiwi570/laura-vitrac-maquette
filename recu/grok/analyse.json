@@ -1,0 +1,266 @@
+{
+  "dossier": "/home/claude/projet/laura-vitrac-maquette/recu/grok",
+  "date": "2026-12-16T19:59:02.470Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "atelier-bureau.jpg",
+      "nom": "atelier-bureau",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 506300,
+      "transparence": false,
+      "sujet": {
+        "x": 53.1,
+        "y": 0,
+        "l": 46.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        87,
+        45
+      ],
+      "cadrage_css": "87% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 1.06,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c0c49680d09898d0",
+      "drapeaux": [
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "bac-revelateur.jpg",
+      "nom": "bac-revelateur",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 373270,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5.6,
+        "l": 87.5,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        45
+      ],
+      "cadrage_css": "42% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 22.1,
+        "bruit": 0.53,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "360e8e18198b83c0",
+      "drapeaux": []
+    },
+    {
+      "fichier": "chambre-noire.jpg",
+      "nom": "chambre-noire",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 395212,
+      "transparence": false,
+      "sujet": {
+        "x": 43.8,
+        "y": 27.8,
+        "l": 56.3,
+        "h": 61.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        73,
+        72
+      ],
+      "cadrage_css": "73% 72%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.9,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 25.6,
+        "bruit": 0.76,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f0f0b2f7e61a1906",
+      "drapeaux": [
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "micro-pupitre.jpg",
+      "nom": "micro-pupitre",
+      "drapeau": null,
+      "largeur": 1152,
+      "hauteur": 1728,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 249829,
+      "transparence": false,
+      "sujet": {
+        "x": 36.4,
+        "y": 31.3,
+        "l": 59.1,
+        "h": 59.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        71
+      ],
+      "cadrage_css": "68% 71%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 11.2,
+        "bruit": 0.41,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "05040a181939f192",
+      "drapeaux": [
+        "calme gauche/haut"
+      ]
+    }
+  ]
+}

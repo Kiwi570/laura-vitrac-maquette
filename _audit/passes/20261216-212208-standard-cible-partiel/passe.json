@@ -1,0 +1,17 @@
+{
+ "id": "20261216-212208-standard-cible-partiel",
+ "date": "2026-12-16T20:23:29.022Z",
+ "date_locale": "2026-12-16T21:23:29+01:00",
+ "niveau": "standard",
+ "pages": "/,/a-propos",
+ "etapes": [
+  "fichiers",
+  "fluidite"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

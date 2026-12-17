@@ -1,0 +1,62 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 33,
+  "main": 35,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Retourner le tirage : Caviar d",
+    "Tirage suivant",
+    "Retourner le tirage : Château "
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 42,
+  "main": 58,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Retourner le tirage : Caviar d",
+    "Tirage suivant",
+    "Retourner le tirage : Château "
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1.1,
+  "epingle": null,
+  "change": null,
+  "seul": 38,
+  "main": 61,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Retourner le tirage : Caviar d",
+    "Tirage suivant",
+    "Retourner le tirage : Château "
+   ]
+  }
+ }
+]

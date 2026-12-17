@@ -1,0 +1,15 @@
+{
+  "nom": "Laura Vitrac",
+  "adresse": "https://laura-vitrac-maquette.vercel.app",
+  "siteActuel": "www.lauravitrac.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "realisations", "enseignement", "a-propos", "contact"],
+  "actionEntete": { "page": "contact" },
+  "couleurs": { "fond": "#F1EFEA", "texte": "#161514", "voile": "#161514", "ouverture": "#161514", "menu": "#161514", "theme": "#F1EFEA" },
+  "formeVoile": "iris",
+  "contact": { "email": "contact@lauravitrac.fr", "villes": "Bordeaux · Paris", "linkedin": "https://fr.linkedin.com/in/laura-vitrac-131a87127", "instagram": "https://www.instagram.com/laura_vitrac" },
+  "polices": ["/assets/fonts/gloock.woff2", "/assets/fonts/public-sans.woff2", "/assets/fonts/plex-mono.woff2"],
+  "imagePartage": "tirage-pelle-800.webp",
+  "curseur": false
+}

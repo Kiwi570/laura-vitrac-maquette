@@ -1,0 +1,6 @@
+[
+  { "valeur": 15, "prefixe": "+ de ", "suffixe": " ans", "libelle": "d'expérience en communication et en marketing" },
+  { "valeur": 100, "prefixe": "+ de ", "suffixe": "", "libelle": "événements organisés" },
+  { "valeur": 1.5, "prefixe": "+ de ", "suffixe": " M€", "libelle": "de budgets gérés", "decimales": 1 },
+  { "valeur": 1500, "prefixe": "+ de ", "suffixe": " h", "libelle": "d'enseignement supérieur" }
+]

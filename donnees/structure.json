@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Laura Vitrac, communication & marketing",
+  "url": "https://laura-vitrac-maquette.vercel.app/",
+  "email": "contact@lauravitrac.fr",
+  "areaServed": ["Bordeaux", "Paris"],
+  "founder": { "@type": "Person", "name": "Laura Vitrac", "jobTitle": "Consultante en communication et marketing" },
+  "sameAs": ["https://fr.linkedin.com/in/laura-vitrac-131a87127", "https://www.instagram.com/laura_vitrac"],
+  "description": "Consultante en communication et marketing à Bordeaux et Paris : diagnostic, stratégie, gestion de projet, réseaux sociaux, newsletters, événements. Intervenante en enseignement supérieur."
+}

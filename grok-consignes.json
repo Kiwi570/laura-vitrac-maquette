@@ -1,0 +1,62 @@
+{
+  "client": "Laura Vitrac",
+  "activite": "conseil",
+  "direction": "Tirages",
+  "date": "2026-12-16T18:53:08.082Z",
+  "images": [
+    {
+      "nom": "grok/chambre-noire",
+      "fichier": "chambre-noire.jpg",
+      "page": "accueil",
+      "emplacement": "Le moment : fond de la table des tirages",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "An empty darkroom counter of matte black slate seen at a low angle, one red safelight glowing softly near the top edge, faint red reflections on the slate, deep soft shadows, nothing on the counter. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, a writer and photographer's studio table: warm white paper, black and white photographic prints, black ink, a single red darkroom safelight mood, palette of warm paper white #F1EFEA, silver grey #E4E1DA, darkroom black #161514, one safelight red #A3241C, soft daylight from the side, or the red glow of a darkroom safelight; black and white photography, tactile baryta photo paper, matte slate, linen, ink, brushed silver, set in an anonymous studio or darkroom, never an identifiable place on timeless, no season visible, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/atelier-bureau",
+      "fichier": "atelier-bureau.jpg",
+      "page": "contact",
+      "emplacement": "Ouverture de la page Contact",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide aerial view of a writing desk seen from directly above, covered with warm white paper, a fountain pen, a few blank photographic prints lying face down, a small magnifying loupe and a cup of black coffee, soft daylight from the left, black and white photograph at dawn, two currents of different colours meeting and slowly mixing, soft mist, immense and calm, no buildings. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, a writer and photographer's studio table: warm white paper, black and white photographic prints, black ink, a single red darkroom safelight mood, palette of warm paper white #F1EFEA, silver grey #E4E1DA, darkroom black #161514, one safelight red #A3241C, soft daylight from the side, or the red glow of a darkroom safelight; black and white photography, tactile baryta photo paper, matte slate, linen, ink, brushed silver, set in an anonymous studio or darkroom, never an identifiable place on timeless, no season visible, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/micro-pupitre",
+      "fichier": "micro-pupitre.jpg",
+      "page": "enseignement",
+      "emplacement": "Ouverture de la page Enseignement",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide aerial view of a vintage silver microphone on a stand in front of a plain wooden lectern, the room behind completely dark and out of focus, soft side light, black and white photograph at dawn, two currents of different colours meeting and slowly mixing, soft mist, immense and calm, no buildings. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, a writer and photographer's studio table: warm white paper, black and white photographic prints, black ink, a single red darkroom safelight mood, palette of warm paper white #F1EFEA, silver grey #E4E1DA, darkroom black #161514, one safelight red #A3241C, soft daylight from the side, or the red glow of a darkroom safelight; black and white photography, tactile baryta photo paper, matte slate, linen, ink, brushed silver, set in an anonymous studio or darkroom, never an identifiable place on timeless, no season visible, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/bac-revelateur",
+      "fichier": "bac-revelateur.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A photographic developing tray filled with liquid under a red darkroom safelight, a blank white sheet of photo paper submerged, gentle ripples on the liquid, nothing printed on the paper. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, a writer and photographer's studio table: warm white paper, black and white photographic prints, black ink, a single red darkroom safelight mood, palette of warm paper white #F1EFEA, silver grey #E4E1DA, darkroom black #161514, one safelight red #A3241C, soft daylight from the side, or the red glow of a darkroom safelight; black and white photography, tactile baryta photo paper, matte slate, linen, ink, brushed silver, set in an anonymous studio or darkroom, never an identifiable place on timeless, no season visible, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

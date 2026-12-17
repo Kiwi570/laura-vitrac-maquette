@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enseignement supérieur · Laura Vitrac</title>
+<meta name="description" content="Plus de 1 500 heures d&#39;enseignement : prise de parole en public, planning stratégique, performance marketing, prospective. ISIC, ISEG, Campus Diderot, Euridis.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://laura-vitrac-maquette.vercel.app/enseignement">
+<style>:root{--fond:#F1EFEA;--texte:#161514;--voile-fond:#161514;--ouverture-fond:#161514;--menu-fond:#161514}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'IBM Plex Mono';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1EFEA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Laura Vitrac">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Enseignement supérieur · Laura Vitrac">
+<meta property="og:description" content="Plus de 1 500 heures d&#39;enseignement : prise de parole en public, planning stratégique, performance marketing, prospective. ISIC, ISEG, Campus Diderot, Euridis.">
+<meta property="og:url" content="https://laura-vitrac-maquette.vercel.app/enseignement">
+<meta property="og:image" content="https://laura-vitrac-maquette.vercel.app/assets/partage/enseignement-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Laura Vitrac, intervenante en enseignement supérieur">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Laura Vitrac, communication & marketing","url":"https://laura-vitrac-maquette.vercel.app/","email":"contact@lauravitrac.fr","areaServed":["Bordeaux","Paris"],"founder":{"@type":"Person","name":"Laura Vitrac","jobTitle":"Consultante en communication et marketing"},"sameAs":["https://fr.linkedin.com/in/laura-vitrac-131a87127","https://www.instagram.com/laura_vitrac"],"description":"Consultante en communication et marketing à Bordeaux et Paris : diagnostic, stratégie, gestion de projet, réseaux sociaux, newsletters, événements. Intervenante en enseignement supérieur."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-lueur"></span><span data-voile-libelle>Enseignement</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-lueur"></span>
+  <p class="ouverture-nom" data-ouverture-objet>Laura Vitrac</p>
+  <p class="ouverture-ligne">communication &amp; marketing</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Laura Vitrac" data-libelle="Accueil">
+      <span class="logo-nom">Laura<br>Vitrac</span><span class="logo-metier">communication &amp; marketing</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/enseignement" data-libelle="Enseignement" aria-current="page">Enseignement</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Prendre rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:2"><a href="/enseignement" class="menu-lien" data-libelle="Enseignement" aria-current="page">Enseignement</a></li><li style="--i:3"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a href="/contact" class="bouton" data-libelle="Contact">Prendre rendez-vous</a></p>
+  <p class="menu-contact"><a href="mailto:contact@lauravitrac.fr">contact@lauravitrac.fr</a><br>Bordeaux · Paris</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-ens ecran" id="debut">
+  <div class="ouv-ens-texte">
+    <p class="surtitre" data-anime>Intervenante en enseignement supérieur</p>
+    <h1 data-anime="lignes">Transmettre</h1>
+    <p class="ouv-ens-chiffre" data-anime aria-hidden="true">1 500 h</p>
+    <p class="ouv-ens-legende" data-anime>+ de 1 500 heures d&#39;enseignement</p>
+    <p class="ouv-ens-intro masque-ecran-bas" data-anime>Depuis plusieurs années, j&#39;interviens dans des établissements d&#39;enseignement supérieur, très heureuse de partager les savoirs et d&#39;accompagner des étudiants engagés.</p>
+    <p data-anime class="ouv-ens-actions"><a href="/contact?sujet=enseignement" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Proposer une intervention</a><span class="ouv-info" data-info-cle>ISEG depuis 2021 · ISIC depuis 2022</span></p>
+  </div>
+  <figure class="media ouv-ens-media" data-grok data-prioritaire data-fx="parallaxe" data-iris-centre style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/micro-pupitre-1280.webp" srcset="/assets/images/grok/micro-pupitre-640.webp 640w, /assets/images/grok/micro-pupitre-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 42vw" alt="Micro ancien devant un pupitre de bois" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="pedagogie conteneur" id="pedagogie">
+  <svg class="guillemets" viewBox="0 0 120 90" aria-hidden="true" data-visuel data-fx="trace"><path d="M14 70 C 6 52 10 28 34 14 M20 58 C 30 52 46 56 46 68 C 46 80 30 84 22 76 M66 70 C 58 52 62 28 86 14 M72 58 C 82 52 98 56 98 68 C 98 80 82 84 74 76" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+  <blockquote class="pedagogie-citation"><p data-anime="lignes">Derrière chaque acte de communication, il y a avant tout une femme, un homme. Être soi, pleinement soi.</p></blockquote>
+  <div class="pedagogie-texte">
+    <h2 data-anime="lignes">Une pédagogie active</h2>
+    <p data-anime>L&#39;esprit critique, l&#39;analyse et l&#39;adaptation pour mieux comprendre afin de mieux agir. Prendre en compte la personnalité de chaque étudiant, ses soft skills, pour qu&#39;il s&#39;épanouisse dans sa singularité.</p>
+  </div>
+</section>
+<section class="ecoles fond-argent" id="etablissements">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Les établissements</h2>
+    <ul class="ecoles-liste" data-anime="cascade">
+      <li class="ecole" id="isic">
+        <figure class="media logo-client ecole-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/universite-bordeaux-montaigne-isic-320.webp" srcset="/assets/images/logos/universite-bordeaux-montaigne-isic-160.webp 160w, /assets/images/logos/universite-bordeaux-montaigne-isic-320.webp 320w" sizes="160px" alt="Université Bordeaux Montaigne · ISIC" width="320" height="319" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Chargée d&#39;enseignement · Depuis 2022</p>
+        <h3>Université Bordeaux Montaigne · ISIC</h3>
+        <p class="ecole-niveau">Licence 3 des sciences de l&#39;information et de la communication</p>
+        <ul><li>Prise de parole en public et communication orale</li><li>Cours magistraux en amphithéâtre et travaux dirigés</li><li>129 heures de septembre à décembre, 150 étudiants par an</li></ul>
+      </li><li class="ecole" id="iseg">
+        <figure class="media logo-client ecole-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/iseg-ecole-marketing-communication-320.webp" srcset="/assets/images/logos/iseg-ecole-marketing-communication-160.webp 160w, /assets/images/logos/iseg-ecole-marketing-communication-320.webp 320w" sizes="160px" alt="ISEG · marketing, communication, digital" width="320" height="166" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Intervenante professionnelle · Depuis 2021</p>
+        <h3>ISEG · marketing, communication, digital</h3>
+        <p class="ecole-niveau">Du Bachelor 1 au Master 2</p>
+        <ul><li>Outils de veille, performance marketing</li><li>Planning stratégique, prospective</li><li>Coach des business games, project weeks et workshops</li></ul>
+      </li><li class="ecole" id="diderot">
+        <figure class="media logo-client ecole-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/diderot-education-ecoles-egpn-320.webp" srcset="/assets/images/logos/diderot-education-ecoles-egpn-160.webp 160w, /assets/images/logos/diderot-education-ecoles-egpn-320.webp 320w" sizes="160px" alt="Campus Diderot Education" width="320" height="69" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Intervenante</p>
+        <h3>Campus Diderot Education</h3>
+        <p class="ecole-niveau">Bachelor et Master</p>
+        <ul><li>Communication et marketing</li><li>Développement personnel et professionnel</li></ul>
+      </li><li class="ecole" id="euridis">
+        <figure class="media logo-client ecole-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/euridis-business-school-ecole-320.webp" srcset="/assets/images/logos/euridis-business-school-ecole-160.webp 160w, /assets/images/logos/euridis-business-school-ecole-320.webp 320w" sizes="160px" alt="Euridis Business School" width="320" height="61" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Intervenante</p>
+        <h3>Euridis Business School</h3>
+        <p class="ecole-niveau">BTS NDRC et CCST</p>
+        <ul><li>Blocs 3 : relation client et développement de réseau</li></ul>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="amphi fond-nuit" id="amphi">
+  <div class="conteneur amphi-grille">
+    <div class="amphi-texte">
+      <h2 data-anime="lignes">150 étudiants par an</h2>
+      <p data-anime>À l&#39;université, j&#39;accompagne chaque année une promotion de Licence 3 dans une matière essentielle pour s&#39;exprimer pleinement : la prise de parole en public.</p>
+      <p class="amphi-compte" data-anime><span data-compteur="150">150</span> <span>places</span></p>
+    </div>
+    <figure class="amphi-figure">
+      <svg class="amphi-svg" viewBox="0 0 800 400" role="img" aria-label="Une place par étudiant : 150 par an, 129 heures de septembre à décembre." data-effet="amphi">
+        <path class="amphi-scene" d="M300 392 L500 392" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <g class="amphi-places"><circle cx="283.8" cy="361.5" r="7" style="--n:0"/><circle cx="292.2" cy="347.3" r="7" style="--n:1"/><circle cx="305.0" cy="334.5" r="7" style="--n:2"/><circle cx="321.7" cy="323.6" r="7" style="--n:3"/><circle cx="341.7" cy="315.0" r="7" style="--n:4"/><circle cx="364.0" cy="309.0" r="7" style="--n:5"/><circle cx="387.8" cy="306.0" r="7" style="--n:6"/><circle cx="412.2" cy="306.0" r="7" style="--n:7"/><circle cx="436.0" cy="309.0" r="7" style="--n:8"/><circle cx="458.3" cy="315.0" r="7" style="--n:9"/><circle cx="478.3" cy="323.6" r="7" style="--n:10"/><circle cx="495.0" cy="334.5" r="7" style="--n:11"/><circle cx="507.8" cy="347.3" r="7" style="--n:12"/><circle cx="516.2" cy="361.5" r="7" style="--n:13"/><circle cx="250.8" cy="356.3" r="7" style="--n:14"/><circle cx="259.2" cy="341.4" r="7" style="--n:15"/><circle cx="271.3" cy="327.6" r="7" style="--n:16"/><circle cx="286.9" cy="315.2" r="7" style="--n:17"/><circle cx="305.6" cy="304.6" r="7" style="--n:18"/><circle cx="326.9" cy="296.0" r="7" style="--n:19"/><circle cx="350.1" cy="289.7" r="7" style="--n:20"/><circle cx="374.7" cy="285.8" r="7" style="--n:21"/><circle cx="400.0" cy="284.5" r="7" style="--n:22"/><circle cx="425.3" cy="285.8" r="7" style="--n:23"/><circle cx="449.9" cy="289.7" r="7" style="--n:24"/><circle cx="473.1" cy="296.0" r="7" style="--n:25"/><circle cx="494.4" cy="304.6" r="7" style="--n:26"/><circle cx="513.1" cy="315.2" r="7" style="--n:27"/><circle cx="528.7" cy="327.6" r="7" style="--n:28"/><circle cx="540.8" cy="341.4" r="7" style="--n:29"/><circle cx="549.2" cy="356.3" r="7" style="--n:30"/><circle cx="217.9" cy="351.0" r="7" style="--n:31"/><circle cx="226.1" cy="335.7" r="7" style="--n:32"/><circle cx="237.7" cy="321.2" r="7" style="--n:33"/><circle cx="252.4" cy="307.8" r="7" style="--n:34"/><circle cx="270.0" cy="295.8" r="7" style="--n:35"/><circle cx="290.0" cy="285.5" r="7" style="--n:36"/><circle cx="312.2" cy="276.9" r="7" style="--n:37"/><circle cx="336.0" cy="270.4" r="7" style="--n:38"/><circle cx="361.1" cy="266.0" r="7" style="--n:39"/><circle cx="387.0" cy="263.7" r="7" style="--n:40"/><circle cx="413.0" cy="263.7" r="7" style="--n:41"/><circle cx="438.9" cy="266.0" r="7" style="--n:42"/><circle cx="464.0" cy="270.4" r="7" style="--n:43"/><circle cx="487.8" cy="276.9" r="7" style="--n:44"/><circle cx="510.0" cy="285.5" r="7" style="--n:45"/><circle cx="530.0" cy="295.8" r="7" style="--n:46"/><circle cx="547.6" cy="307.8" r="7" style="--n:47"/><circle cx="562.3" cy="321.2" r="7" style="--n:48"/><circle cx="573.9" cy="335.7" r="7" style="--n:49"/><circle cx="582.1" cy="351.0" r="7" style="--n:50"/><circle cx="185.0" cy="345.8" r="7" style="--n:51"/><circle cx="193.6" cy="329.3" r="7" style="--n:52"/><circle cx="205.5" cy="313.7" r="7" style="--n:53"/><circle cx="220.4" cy="299.1" r="7" style="--n:54"/><circle cx="238.2" cy="285.8" r="7" style="--n:55"/><circle cx="258.5" cy="273.9" r="7" style="--n:56"/><circle cx="281.0" cy="263.8" r="7" style="--n:57"/><circle cx="305.5" cy="255.5" r="7" style="--n:58"/><circle cx="331.4" cy="249.1" r="7" style="--n:59"/><circle cx="358.4" cy="244.8" r="7" style="--n:60"/><circle cx="386.1" cy="242.6" r="7" style="--n:61"/><circle cx="413.9" cy="242.6" r="7" style="--n:62"/><circle cx="441.6" cy="244.8" r="7" style="--n:63"/><circle cx="468.6" cy="249.1" r="7" style="--n:64"/><circle cx="494.5" cy="255.5" r="7" style="--n:65"/><circle cx="519.0" cy="263.8" r="7" style="--n:66"/><circle cx="541.5" cy="273.9" r="7" style="--n:67"/><circle cx="561.8" cy="285.8" r="7" style="--n:68"/><circle cx="579.6" cy="299.1" r="7" style="--n:69"/><circle cx="594.5" cy="313.7" r="7" style="--n:70"/><circle cx="606.4" cy="329.3" r="7" style="--n:71"/><circle cx="615.0" cy="345.8" r="7" style="--n:72"/><circle cx="152.0" cy="340.5" r="7" style="--n:73"/><circle cx="161.0" cy="323.2" r="7" style="--n:74"/><circle cx="173.0" cy="306.6" r="7" style="--n:75"/><circle cx="188.1" cy="291.0" r="7" style="--n:76"/><circle cx="205.9" cy="276.5" r="7" style="--n:77"/><circle cx="226.3" cy="263.4" r="7" style="--n:78"/><circle cx="249.0" cy="251.8" r="7" style="--n:79"/><circle cx="273.6" cy="242.0" r="7" style="--n:80"/><circle cx="299.9" cy="233.9" r="7" style="--n:81"/><circle cx="327.6" cy="227.8" r="7" style="--n:82"/><circle cx="356.2" cy="223.6" r="7" style="--n:83"/><circle cx="385.3" cy="221.5" r="7" style="--n:84"/><circle cx="414.7" cy="221.5" r="7" style="--n:85"/><circle cx="443.8" cy="223.6" r="7" style="--n:86"/><circle cx="472.4" cy="227.8" r="7" style="--n:87"/><circle cx="500.1" cy="233.9" r="7" style="--n:88"/><circle cx="526.4" cy="242.0" r="7" style="--n:89"/><circle cx="551.0" cy="251.8" r="7" style="--n:90"/><circle cx="573.7" cy="263.4" r="7" style="--n:91"/><circle cx="594.1" cy="276.5" r="7" style="--n:92"/><circle cx="611.9" cy="291.0" r="7" style="--n:93"/><circle cx="627.0" cy="306.6" r="7" style="--n:94"/><circle cx="639.0" cy="323.2" r="7" style="--n:95"/><circle cx="648.0" cy="340.5" r="7" style="--n:96"/><circle cx="119.1" cy="335.3" r="7" style="--n:97"/><circle cx="128.3" cy="317.2" r="7" style="--n:98"/><circle cx="140.5" cy="299.8" r="7" style="--n:99"/><circle cx="155.5" cy="283.3" r="7" style="--n:100"/><circle cx="173.3" cy="267.8" r="7" style="--n:101"/><circle cx="193.7" cy="253.7" r="7" style="--n:102"/><circle cx="216.3" cy="240.9" r="7" style="--n:103"/><circle cx="240.9" cy="229.7" r="7" style="--n:104"/><circle cx="267.4" cy="220.1" r="7" style="--n:105"/><circle cx="295.3" cy="212.3" r="7" style="--n:106"/><circle cx="324.4" cy="206.4" r="7" style="--n:107"/><circle cx="354.3" cy="202.4" r="7" style="--n:108"/><circle cx="384.7" cy="200.5" r="7" style="--n:109"/><circle cx="415.3" cy="200.5" r="7" style="--n:110"/><circle cx="445.7" cy="202.4" r="7" style="--n:111"/><circle cx="475.6" cy="206.4" r="7" style="--n:112"/><circle cx="504.7" cy="212.3" r="7" style="--n:113"/><circle cx="532.6" cy="220.1" r="7" style="--n:114"/><circle cx="559.1" cy="229.7" r="7" style="--n:115"/><circle cx="583.7" cy="240.9" r="7" style="--n:116"/><circle cx="606.3" cy="253.7" r="7" style="--n:117"/><circle cx="626.7" cy="267.8" r="7" style="--n:118"/><circle cx="644.5" cy="283.3" r="7" style="--n:119"/><circle cx="659.5" cy="299.8" r="7" style="--n:120"/><circle cx="671.7" cy="317.2" r="7" style="--n:121"/><circle cx="680.9" cy="335.3" r="7" style="--n:122"/><circle cx="86.2" cy="330.0" r="7" style="--n:123"/><circle cx="96.0" cy="310.6" r="7" style="--n:124"/><circle cx="108.9" cy="291.8" r="7" style="--n:125"/><circle cx="124.8" cy="274.0" r="7" style="--n:126"/><circle cx="143.5" cy="257.3" r="7" style="--n:127"/><circle cx="164.9" cy="241.8" r="7" style="--n:128"/><circle cx="188.7" cy="227.7" r="7" style="--n:129"/><circle cx="214.7" cy="215.2" r="7" style="--n:130"/><circle cx="242.5" cy="204.4" r="7" style="--n:131"/><circle cx="272.0" cy="195.4" r="7" style="--n:132"/><circle cx="302.9" cy="188.4" r="7" style="--n:133"/><circle cx="334.7" cy="183.2" r="7" style="--n:134"/><circle cx="367.2" cy="180.2" r="7" style="--n:135"/><circle cx="400.0" cy="179.1" r="7" style="--n:136"/><circle cx="432.8" cy="180.2" r="7" style="--n:137"/><circle cx="465.3" cy="183.2" r="7" style="--n:138"/><circle cx="497.1" cy="188.4" r="7" style="--n:139"/><circle cx="528.0" cy="195.4" r="7" style="--n:140"/><circle cx="557.5" cy="204.4" r="7" style="--n:141"/><circle cx="585.3" cy="215.2" r="7" style="--n:142"/><circle cx="611.3" cy="227.7" r="7" style="--n:143"/><circle cx="635.1" cy="241.8" r="7" style="--n:144"/><circle cx="656.5" cy="257.3" r="7" style="--n:145"/><circle cx="675.2" cy="274.0" r="7" style="--n:146"/><circle cx="691.1" cy="291.8" r="7" style="--n:147"/><circle cx="704.0" cy="310.6" r="7" style="--n:148"/><circle cx="713.8" cy="330.0" r="7" style="--n:149"/></g>
+      </svg>
+      <figcaption class="amphi-legende">Une place par étudiant : 150 par an, 129 heures de septembre à décembre.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="matieres conteneur" id="matieres">
+  <h2 data-anime="lignes">À l&#39;ISEG, du Bachelor au Master</h2>
+  <ol class="emploi" data-anime="cascade" data-visuel>
+    <li><span class="emploi-niveau">Bachelor 1</span><span class="emploi-matiere">Outils de veille</span></li><li><span class="emploi-niveau">Master 1</span><span class="emploi-matiere">Performance marketing</span></li><li><span class="emploi-niveau">Master 1</span><span class="emploi-matiere">Planning stratégique</span></li><li><span class="emploi-niveau">Master 2</span><span class="emploi-matiere">Prospective</span></li>
+  </ol>
+  <p class="matieres-coach" data-anime>Coach des business games, des project weeks et des workshops avec des marques : Coosto, Meetic, JCDecaux, Lacoste, Coca-Cola, Bernard Magrez, Microsoft…</p>
+  <p class="matieres-coach" data-anime>Coach des projets entrepreneuriaux en Master 1 et Master 2.</p>
+</section>
+<section class="fin-carte conteneur" id="fin">
+  <div class="fin-carte-int" data-anime="cascade">
+    <h2>Une école, un module, un workshop ?</h2>
+    <p>Je construis des interventions sur la prise de parole, le planning stratégique et la performance marketing.</p>
+    <p><a href="/contact?sujet=enseignement" class="bouton" data-libelle="Contact">Proposer une intervention</a></p>
+  </div>
+  <svg class="fin-carte-dessin" viewBox="0 0 160 220" aria-hidden="true" data-visuel data-fx="trace"><path d="M80 18 C 58 18 52 34 52 50 L52 96 C 52 114 64 126 80 126 C 96 126 108 114 108 96 L108 50 C 108 34 102 18 80 18 Z M40 92 C 40 124 58 146 80 146 C 102 146 120 124 120 92 M80 146 L80 190 M54 196 L106 196 M62 52 L98 52 M62 68 L98 68 M62 84 L98 84" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</section>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Laura Vitrac</p>
+      <p>communication &amp; marketing<br>Bordeaux · Paris</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="mailto:contact@lauravitrac.fr">contact@lauravitrac.fr</a></p>
+      <ul class="pied-reseaux"><li><a href="https://fr.linkedin.com/in/laura-vitrac-131a87127" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/laura_vitrac" target="_blank" rel="noopener">Instagram</a></li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/enseignement" data-libelle="Enseignement" aria-current="page">Enseignement</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette réalisée pour présenter une nouvelle version du site. Formulaires simulés : rien n&#39;est envoyé.</p><p>© 2026 Laura Vitrac</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lauravitrac.fr">Écrire</a>
+  <a href="/contact" class="bouton" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisations · Laura Vitrac</title>
+<meta name="description" content="Caviar d&#39;Aquitaine, Château Jean Voisin, MyTraiteur, Cheops Technology, Bayern Automobiles : missions de conseil et postes de responsable marketing.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://laura-vitrac-maquette.vercel.app/realisations">
+<style>:root{--fond:#F1EFEA;--texte:#161514;--voile-fond:#161514;--ouverture-fond:#161514;--menu-fond:#161514}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gloock';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'IBM Plex Mono';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gloock secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F1EFEA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Laura Vitrac">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisations · Laura Vitrac">
+<meta property="og:description" content="Caviar d&#39;Aquitaine, Château Jean Voisin, MyTraiteur, Cheops Technology, Bayern Automobiles : missions de conseil et postes de responsable marketing.">
+<meta property="og:url" content="https://laura-vitrac-maquette.vercel.app/realisations">
+<meta property="og:image" content="https://laura-vitrac-maquette.vercel.app/assets/partage/realisations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les réalisations de Laura Vitrac, en tirages noir et blanc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Laura Vitrac, communication & marketing","url":"https://laura-vitrac-maquette.vercel.app/","email":"contact@lauravitrac.fr","areaServed":["Bordeaux","Paris"],"founder":{"@type":"Person","name":"Laura Vitrac","jobTitle":"Consultante en communication et marketing"},"sameAs":["https://fr.linkedin.com/in/laura-vitrac-131a87127","https://www.instagram.com/laura_vitrac"],"description":"Consultante en communication et marketing à Bordeaux et Paris : diagnostic, stratégie, gestion de projet, réseaux sociaux, newsletters, événements. Intervenante en enseignement supérieur."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-lueur"></span><span data-voile-libelle>Réalisations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-lueur"></span>
+  <p class="ouverture-nom" data-ouverture-objet>Laura Vitrac</p>
+  <p class="ouverture-ligne">communication &amp; marketing</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Laura Vitrac" data-libelle="Accueil">
+      <span class="logo-nom">Laura<br>Vitrac</span><span class="logo-metier">communication &amp; marketing</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/enseignement" data-libelle="Enseignement">Enseignement</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Prendre rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li style="--i:2"><a href="/enseignement" class="menu-lien" data-libelle="Enseignement">Enseignement</a></li><li style="--i:3"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a href="/contact" class="bouton" data-libelle="Contact">Prendre rendez-vous</a></p>
+  <p class="menu-contact"><a href="mailto:contact@lauravitrac.fr">contact@lauravitrac.fr</a><br>Bordeaux · Paris</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-real" id="debut">
+  <div class="conteneur ouv-real-tete">
+    <p class="surtitre" data-anime>Réalisations · 2007 à aujourd&#39;hui</p>
+    <h1 class="titre-geant" data-anime="lettres">Réalisations</h1>
+    <div class="ouv-real-bas">
+      <p class="ouv-real-texte masque-ecran-bas" data-anime>Six missions de conseil et deux postes de responsable marketing. Les images sont tirées de mes planches : ouvrez-les.</p>
+      <p class="ouv-real-actions" data-anime><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander un premier échange</a><span class="ouv-info" data-info-cle>8 références · conseil, marketing, événementiel</span></p>
+    </div>
+  </div>
+  <div class="bande-tirages" data-effet="bande">
+    <div class="bande-piste">
+      <figure class="tirage bande-t bande-t--0" data-pose data-anime="gsap">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-caviar-480.webp" srcset="/assets/images/tirage-caviar-480.webp 480w" sizes="(max-width: 760px) 70vw, 24vw" alt="Deux boîtes de caviar ouvertes, tenues à pleines mains" width="480" height="474" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage bande-t bande-t--1" data-iris-centre>
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-pelle-800.webp" srcset="/assets/images/tirage-pelle-480.webp 480w, /assets/images/tirage-pelle-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pelle et échelle posées devant les cuves du chai" width="800" height="601" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage bande-t bande-t--2" data-pose data-anime="gsap">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-bourriche-800.webp" srcset="/assets/images/tirage-bourriche-480.webp 480w, /assets/images/tirage-bourriche-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Plateau-repas MyTraiteur présenté dans une bourriche" width="800" height="534" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage bande-t bande-t--3" data-pose data-anime="gsap">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-thermometre-800.webp" srcset="/assets/images/tirage-thermometre-480.webp 480w, /assets/images/tirage-thermometre-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Thermomètre de cuve dans le chai, en noir et blanc" width="800" height="1087" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage bande-t bande-t--4" data-pose data-anime="gsap">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-mini-800.webp" srcset="/assets/images/tirage-mini-480.webp 480w, /assets/images/tirage-mini-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Lancement d&#39;une BMW devant les invités d&#39;une soirée" width="800" height="527" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage bande-t bande-t--5" data-pose data-anime="gsap">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-cuve-2021-800.webp" srcset="/assets/images/tirage-cuve-2021-480.webp 480w, /assets/images/tirage-cuve-2021-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Cuve inox marquée à la craie « 2021 », reflets du chai" width="800" height="1069" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage bande-t bande-t--6" data-pose data-anime="gsap">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-cheops-800.webp" srcset="/assets/images/tirage-cheops-480.webp 480w, /assets/images/tirage-cheops-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Atelier de travail autour d&#39;une grande table, écrans au mur" width="800" height="575" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="liste-real conteneur" id="liste" aria-labelledby="liste-titre">
+  <h2 id="liste-titre" class="visuellement-cache">Réalisations</h2>
+  <div class="filtres" role="group" aria-label="Filtrer les réalisations" data-filtres data-anime="cascade">
+    <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout <span>8</span></button>
+    <button type="button" class="filtre" data-filtre="conseil" aria-pressed="false">Conseil <span>6</span></button>
+    <button type="button" class="filtre" data-filtre="marketing" aria-pressed="false">Responsable marketing <span>2</span></button>
+  </div>
+  <div class="fiches" data-fiches>
+    <article class="fiche fiche--large " id="caviar-aquitaine" data-type="conseil">
+      <header class="fiche-tete">
+        <figure class="media logo-client fiche-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/caviar-aquitaine-320.webp" srcset="/assets/images/logos/caviar-aquitaine-160.webp 160w, /assets/images/logos/caviar-aquitaine-320.webp 320w" sizes="120px" alt="" width="320" height="320" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Mission de conseil · Depuis 2022 · Nouvelle-Aquitaine (33)</p>
+        <h2 data-anime="lignes">Caviar d&#39;Aquitaine</h2>
+        <p class="fiche-role">Consultante en communication et marketing · accompagnement mensuel</p>
+        <p class="fiche-resume" data-anime>Un collectif de quatre producteurs de caviar. Sa mission : valoriser leur savoir-faire, certifier l&#39;origine 100 % Nouvelle-Aquitaine, enregistrer et protéger la marque collective, défendre l&#39;IGP.</p>
+      </header>
+      <div class="fiche-missions">
+        <h3>Ce que j&#39;ai fait</h3>
+        <ul data-anime="cascade"><li>Stratégie de communication digitale : étude sémiotique et documentaire, stratégie de contenu, ligne éditoriale web, rédaction on line et off line, planning éditorial, charte graphique, indicateurs de performance</li><li>Réseaux sociaux et community management : Instagram, Facebook, X, LinkedIn et YouTube</li><li>Suivi du référencement naturel et payant, avec une agence partenaire</li><li>Fiche Google Business Profile et réponses aux avis</li><li>Nouveau site internet (en cours) : webdesign et intégration des contenus sous WordPress</li><li>Médias : reportages photographiques, visites de piscicultures, vidéos témoignages et portraits d&#39;équipe</li></ul>
+      </div>
+      <div class="fiche-tirages fiche-tirages--3"><figure class="tirage fiche-t fiche-t--0" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-caviar-480.webp" srcset="/assets/images/tirage-caviar-480.webp 480w" sizes="(max-width: 760px) 70vw, 24vw" alt="Deux boîtes de caviar ouvertes, tenues à pleines mains" width="480" height="474" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--1" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-bassins-480.webp" srcset="/assets/images/tirage-bassins-480.webp 480w" sizes="(max-width: 760px) 70vw, 24vw" alt="Un enfant de dos devant les bassins d&#39;une pisciculture" width="480" height="495" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--2" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-esturgeon-480.webp" srcset="/assets/images/tirage-esturgeon-480.webp 480w" sizes="(max-width: 760px) 70vw, 24vw" alt="Un esturgeon tenu à bout de bras contre le ciel" width="480" height="503" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure></div>
+      <div class="fiche-planches">
+        <h3>Les planches <span>5</span></h3>
+        <ul class="planches" data-effet="eventail"><li style="--k:0"><a class="planche-vignette" id="planche-caviaraquitaine-reseauxsociaux" href="#planche-caviaraquitaine-reseauxsociaux" data-planche="planches/caviaraquitaine-reseauxsociaux" data-alt="Planche : posts réseaux sociaux de Caviar d&#39;Aquitaine" aria-label="Agrandir la planche : Planche : posts réseaux sociaux de Caviar d&#39;Aquitaine"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/caviaraquitaine-reseauxsociaux-1280.webp" srcset="/assets/images/planches/caviaraquitaine-reseauxsociaux-480.webp 480w, /assets/images/planches/caviaraquitaine-reseauxsociaux-1280.webp 1280w, /assets/images/planches/caviaraquitaine-reseauxsociaux-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:1"><a class="planche-vignette" id="planche-caviaraquitaine-reseauxsociaux-feed" href="#planche-caviaraquitaine-reseauxsociaux-feed" data-planche="planches/caviaraquitaine-reseauxsociaux-feed" data-alt="Planche : le fil Instagram de Caviar d&#39;Aquitaine" aria-label="Agrandir la planche : Planche : le fil Instagram de Caviar d&#39;Aquitaine"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/caviaraquitaine-reseauxsociaux-feed-1280.webp" srcset="/assets/images/planches/caviaraquitaine-reseauxsociaux-feed-480.webp 480w, /assets/images/planches/caviaraquitaine-reseauxsociaux-feed-1280.webp 1280w, /assets/images/planches/caviaraquitaine-reseauxsociaux-feed-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:2"><a class="planche-vignette" id="planche-caviaraquitaine-reseauxsociaux-2" href="#planche-caviaraquitaine-reseauxsociaux-2" data-planche="planches/caviaraquitaine-reseauxsociaux-2" data-alt="Planche : citations pour les réseaux sociaux de Caviar d&#39;Aquitaine" aria-label="Agrandir la planche : Planche : citations pour les réseaux sociaux de Caviar d&#39;Aquitaine"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/caviaraquitaine-reseauxsociaux-2-1280.webp" srcset="/assets/images/planches/caviaraquitaine-reseauxsociaux-2-480.webp 480w, /assets/images/planches/caviaraquitaine-reseauxsociaux-2-1280.webp 1280w, /assets/images/planches/caviaraquitaine-reseauxsociaux-2-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:3"><a class="planche-vignette" id="planche-caviaraquitaine-reseauxsociaux-wording" href="#planche-caviaraquitaine-reseauxsociaux-wording" data-planche="planches/caviaraquitaine-reseauxsociaux-wording" data-alt="Planche : textes de la série sur l&#39;enfance, Caviar d&#39;Aquitaine" aria-label="Agrandir la planche : Planche : textes de la série sur l&#39;enfance, Caviar d&#39;Aquitaine"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/caviaraquitaine-reseauxsociaux-wording-1280.webp" srcset="/assets/images/planches/caviaraquitaine-reseauxsociaux-wording-480.webp 480w, /assets/images/planches/caviaraquitaine-reseauxsociaux-wording-1280.webp 1280w, /assets/images/planches/caviaraquitaine-reseauxsociaux-wording-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:4"><a class="planche-vignette" id="planche-caviaraquitaine-rollup-lauravitrac" href="#planche-caviaraquitaine-rollup-lauravitrac" data-planche="planches/caviaraquitaine-rollup-lauravitrac" data-alt="Planche : le kakémono de Caviar d&#39;Aquitaine" aria-label="Agrandir la planche : Planche : le kakémono de Caviar d&#39;Aquitaine"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/caviaraquitaine-rollup-lauravitrac-1280.webp" srcset="/assets/images/planches/caviaraquitaine-rollup-lauravitrac-480.webp 480w, /assets/images/planches/caviaraquitaine-rollup-lauravitrac-1280.webp 1280w, /assets/images/planches/caviaraquitaine-rollup-lauravitrac-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li></ul>
+      </div>
+    </article><article class="fiche fiche--large fiche--inverse" id="chateau-jean-voisin" data-type="conseil">
+      <header class="fiche-tete">
+        <figure class="media logo-client fiche-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/chateau-jean-voisin-320.webp" srcset="/assets/images/logos/chateau-jean-voisin-160.webp 160w, /assets/images/logos/chateau-jean-voisin-320.webp 320w" sizes="120px" alt="" width="320" height="447" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Mission de conseil · 2022 – 2023 · Saint-Émilion (33)</p>
+        <h2 data-anime="lignes">Château Jean Voisin</h2>
+        <p class="fiche-role">Communication digitale : newsletter et réseaux sociaux</p>
+        <p class="fiche-resume" data-anime>Un domaine de Saint-Émilion Grand Cru. Une voix éditoriale mois après mois, et des images faites au chai et dans les vignes.</p>
+      </header>
+      <div class="fiche-missions">
+        <h3>Ce que j&#39;ai fait</h3>
+        <ul data-anime="cascade"><li>Newsletter mensuelle : chemin de fer, ligne éditoriale et rédaction des articles</li><li>Reportage photographique au chai et dans les vignes</li><li>Réseaux sociaux : stories à la une, Reels et community management</li><li>Tournage et réalisation de vidéos</li></ul>
+      </div>
+      <div class="fiche-tirages fiche-tirages--4"><figure class="tirage fiche-t fiche-t--0" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-thermometre-800.webp" srcset="/assets/images/tirage-thermometre-480.webp 480w, /assets/images/tirage-thermometre-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Thermomètre de cuve dans le chai, en noir et blanc" width="800" height="1087" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--1" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-pelle-800.webp" srcset="/assets/images/tirage-pelle-480.webp 480w, /assets/images/tirage-pelle-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pelle et échelle posées devant les cuves du chai" width="800" height="601" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--2" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-cuve-2021-800.webp" srcset="/assets/images/tirage-cuve-2021-480.webp 480w, /assets/images/tirage-cuve-2021-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Cuve inox marquée à la craie « 2021 », reflets du chai" width="800" height="1069" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--3" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-vignes-800.webp" srcset="/assets/images/tirage-vignes-480.webp 480w, /assets/images/tirage-vignes-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Rangs de vigne sous un ciel d&#39;orage" width="800" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure></div>
+      <div class="fiche-planches">
+        <h3>Les planches <span>5</span></h3>
+        <ul class="planches" data-effet="eventail"><li style="--k:0"><a class="planche-vignette" id="planche-chateaujeanvoisin-lauravitrac" href="#planche-chateaujeanvoisin-lauravitrac" data-planche="planches/chateaujeanvoisin-lauravitrac" data-alt="Planche : newsletter mensuelle de Château Jean Voisin" aria-label="Agrandir la planche : Planche : newsletter mensuelle de Château Jean Voisin"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/chateaujeanvoisin-lauravitrac-1280.webp" srcset="/assets/images/planches/chateaujeanvoisin-lauravitrac-480.webp 480w, /assets/images/planches/chateaujeanvoisin-lauravitrac-1280.webp 1280w, /assets/images/planches/chateaujeanvoisin-lauravitrac-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:1"><a class="planche-vignette" id="planche-chateaujeanvoisin-lauravitrac-2" href="#planche-chateaujeanvoisin-lauravitrac-2" data-planche="planches/chateaujeanvoisin-lauravitrac-2" data-alt="Planche : extraits de la newsletter de Château Jean Voisin" aria-label="Agrandir la planche : Planche : extraits de la newsletter de Château Jean Voisin"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/chateaujeanvoisin-lauravitrac-2-1280.webp" srcset="/assets/images/planches/chateaujeanvoisin-lauravitrac-2-480.webp 480w, /assets/images/planches/chateaujeanvoisin-lauravitrac-2-1280.webp 1280w, /assets/images/planches/chateaujeanvoisin-lauravitrac-2-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:2"><a class="planche-vignette" id="planche-chateaujeanvoisin-lauravitrac-citation" href="#planche-chateaujeanvoisin-lauravitrac-citation" data-planche="planches/chateaujeanvoisin-lauravitrac-citation" data-alt="Planche : posts citations de Château Jean Voisin" aria-label="Agrandir la planche : Planche : posts citations de Château Jean Voisin"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/chateaujeanvoisin-lauravitrac-citation-1280.webp" srcset="/assets/images/planches/chateaujeanvoisin-lauravitrac-citation-480.webp 480w, /assets/images/planches/chateaujeanvoisin-lauravitrac-citation-1280.webp 1280w, /assets/images/planches/chateaujeanvoisin-lauravitrac-citation-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:3"><a class="planche-vignette" id="planche-chateaujeanvoisin-lauravitrac-evenement" href="#planche-chateaujeanvoisin-lauravitrac-evenement" data-planche="planches/chateaujeanvoisin-lauravitrac-evenement" data-alt="Planche : posts événement de Château Jean Voisin" aria-label="Agrandir la planche : Planche : posts événement de Château Jean Voisin"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/chateaujeanvoisin-lauravitrac-evenement-1280.webp" srcset="/assets/images/planches/chateaujeanvoisin-lauravitrac-evenement-480.webp 480w, /assets/images/planches/chateaujeanvoisin-lauravitrac-evenement-1280.webp 1280w, /assets/images/planches/chateaujeanvoisin-lauravitrac-evenement-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:4"><a class="planche-vignette" id="planche-chateaujeanvoisin-lauravitrac-vignettes" href="#planche-chateaujeanvoisin-lauravitrac-vignettes" data-planche="planches/chateaujeanvoisin-lauravitrac-vignettes" data-alt="Planche : vignettes des stories à la une de Château Jean Voisin" aria-label="Agrandir la planche : Planche : vignettes des stories à la une de Château Jean Voisin"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/chateaujeanvoisin-lauravitrac-vignettes-1280.webp" srcset="/assets/images/planches/chateaujeanvoisin-lauravitrac-vignettes-480.webp 480w, /assets/images/planches/chateaujeanvoisin-lauravitrac-vignettes-1280.webp 1280w, /assets/images/planches/chateaujeanvoisin-lauravitrac-vignettes-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li></ul>
+      </div>
+    </article><article class="fiche fiche--large " id="mytraiteur" data-type="conseil">
+      <header class="fiche-tete">
+        <figure class="media logo-client fiche-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/mytraiteur-bordeaux-320.webp" srcset="/assets/images/logos/mytraiteur-bordeaux-160.webp 160w, /assets/images/logos/mytraiteur-bordeaux-320.webp 320w" sizes="120px" alt="" width="320" height="197" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Mission de conseil · 2020 – 2022 · Bordeaux et sa région (33)</p>
+        <h2 data-anime="lignes">MyTraiteur Bordeaux</h2>
+        <p class="fiche-role">City manager de l&#39;agence de Bordeaux</p>
+        <p class="fiche-resume" data-anime>Un traiteur événementiel sur mesure. Développer l&#39;agence bordelaise, de la prospection jusqu&#39;aux soirées.</p>
+      </header>
+      <div class="fiche-missions">
+        <h3>Ce que j&#39;ai fait</h3>
+        <ul data-anime="cascade"><li>Développement du portefeuille clients et prospects de la ville de Bordeaux</li><li>Études de marché et benchmark</li><li>Sourcing et signature de nouveaux partenaires et fournisseurs</li><li>Recherche et développement d&#39;une gamme de plateaux-repas présentés en bourriche d&#39;huîtres</li><li>Gestion d&#39;événements : lancements de produits, inaugurations</li></ul>
+      </div>
+      <div class="fiche-tirages fiche-tirages--3"><figure class="tirage fiche-t fiche-t--0" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-bourriche-800.webp" srcset="/assets/images/tirage-bourriche-480.webp 480w, /assets/images/tirage-bourriche-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Plateau-repas MyTraiteur présenté dans une bourriche" width="800" height="534" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--1" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-cocktail-800.webp" srcset="/assets/images/tirage-cocktail-480.webp 480w, /assets/images/tirage-cocktail-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Buffet de cocktail, bouteilles et verres alignés" width="800" height="954" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--2" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-onepoint-480.webp" srcset="/assets/images/tirage-onepoint-480.webp 480w" sizes="(max-width: 760px) 70vw, 24vw" alt="Plateau de viennoiseries d&#39;un petit-déjeuner d&#39;entreprise" width="480" height="762" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure></div>
+      <div class="fiche-planches">
+        <h3>Les planches <span>6</span></h3>
+        <ul class="planches" data-effet="eventail"><li style="--k:0"><a class="planche-vignette" id="planche-mytraiteur-lauravitrac-bourriche" href="#planche-mytraiteur-lauravitrac-bourriche" data-planche="planches/mytraiteur-lauravitrac-bourriche" data-alt="Planche : plateaux-repas en bourriche" aria-label="Agrandir la planche : Planche : plateaux-repas en bourriche"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/mytraiteur-lauravitrac-bourriche-1280.webp" srcset="/assets/images/planches/mytraiteur-lauravitrac-bourriche-480.webp 480w, /assets/images/planches/mytraiteur-lauravitrac-bourriche-1280.webp 1280w, /assets/images/planches/mytraiteur-lauravitrac-bourriche-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:1"><a class="planche-vignette" id="planche-mytraiteur-lauravitrac-seancephoto" href="#planche-mytraiteur-lauravitrac-seancephoto" data-planche="planches/mytraiteur-lauravitrac-seancephoto" data-alt="Planche : séance photographique de la carte MyTraiteur" aria-label="Agrandir la planche : Planche : séance photographique de la carte MyTraiteur"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/mytraiteur-lauravitrac-seancephoto-1280.webp" srcset="/assets/images/planches/mytraiteur-lauravitrac-seancephoto-480.webp 480w, /assets/images/planches/mytraiteur-lauravitrac-seancephoto-1280.webp 1280w, /assets/images/planches/mytraiteur-lauravitrac-seancephoto-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:2"><a class="planche-vignette" id="planche-mytraiteur-lauravitrac-lappartement" href="#planche-mytraiteur-lauravitrac-lappartement" data-planche="planches/mytraiteur-lauravitrac-lappartement" data-alt="Planche : cocktail MyTraiteur à L&#39;Appartement" aria-label="Agrandir la planche : Planche : cocktail MyTraiteur à L&#39;Appartement"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/mytraiteur-lauravitrac-lappartement-1280.webp" srcset="/assets/images/planches/mytraiteur-lauravitrac-lappartement-480.webp 480w, /assets/images/planches/mytraiteur-lauravitrac-lappartement-1280.webp 1280w, /assets/images/planches/mytraiteur-lauravitrac-lappartement-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:3"><a class="planche-vignette" id="planche-mytraiteur-lauravitrac-sauvagepoesie-1" href="#planche-mytraiteur-lauravitrac-sauvagepoesie-1" data-planche="planches/mytraiteur-lauravitrac-sauvagepoesie-1" data-alt="Planche : inauguration de la boutique Sauvage Poésie" aria-label="Agrandir la planche : Planche : inauguration de la boutique Sauvage Poésie"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/mytraiteur-lauravitrac-sauvagepoesie-1-1280.webp" srcset="/assets/images/planches/mytraiteur-lauravitrac-sauvagepoesie-1-480.webp 480w, /assets/images/planches/mytraiteur-lauravitrac-sauvagepoesie-1-1280.webp 1280w, /assets/images/planches/mytraiteur-lauravitrac-sauvagepoesie-1-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:4"><a class="planche-vignette" id="planche-mytraiteur-lauravitrac-onepoint" href="#planche-mytraiteur-lauravitrac-onepoint" data-planche="planches/mytraiteur-lauravitrac-onepoint" data-alt="Planche : petit-déjeuner MyTraiteur chez OnePoint" aria-label="Agrandir la planche : Planche : petit-déjeuner MyTraiteur chez OnePoint"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/mytraiteur-lauravitrac-onepoint-1280.webp" srcset="/assets/images/planches/mytraiteur-lauravitrac-onepoint-480.webp 480w, /assets/images/planches/mytraiteur-lauravitrac-onepoint-1280.webp 1280w, /assets/images/planches/mytraiteur-lauravitrac-onepoint-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:5"><a class="planche-vignette" id="planche-mytraiteur-lauravitrac-jeanvoisin-1" href="#planche-mytraiteur-lauravitrac-jeanvoisin-1" data-planche="planches/mytraiteur-lauravitrac-jeanvoisin-1" data-alt="Planche : plateaux-repas MyTraiteur pour Château Jean Voisin" aria-label="Agrandir la planche : Planche : plateaux-repas MyTraiteur pour Château Jean Voisin"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/mytraiteur-lauravitrac-jeanvoisin-1-1280.webp" srcset="/assets/images/planches/mytraiteur-lauravitrac-jeanvoisin-1-480.webp 480w, /assets/images/planches/mytraiteur-lauravitrac-jeanvoisin-1-1280.webp 1280w, /assets/images/planches/mytraiteur-lauravitrac-jeanvoisin-1-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li></ul>
+      </div>
+    </article><article class="fiche fiche--planches fiche--inverse" id="cheops-newsletter" data-type="conseil">
+      <header class="fiche-tete">
+        <figure class="media logo-client fiche-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/cheops-technology-320.webp" srcset="/assets/images/logos/cheops-technology-160.webp 160w, /assets/images/logos/cheops-technology-320.webp 320w" sizes="120px" alt="" width="320" height="178" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Mission de conseil · 2020 – 2021 · Canéjan (33)</p>
+        <h2 data-anime="lignes">Cheops Technology</h2>
+        <p class="fiche-role">Création d&#39;une newsletter mensuelle</p>
+        <p class="fiche-resume" data-anime>Un spécialiste des infrastructures informatiques sécurisées et du cloud : 650 collaborateurs, 12 sites en France, 4 divisions.</p>
+      </header>
+      <div class="fiche-missions">
+        <h3>Ce que j&#39;ai fait</h3>
+        <ul data-anime="cascade"><li>Chemin de fer de la newsletter</li><li>Graphisme</li><li>Rédactionnel</li></ul>
+      </div>
+      <div class="fiche-planches">
+        <h3>Les planches <span>3</span></h3>
+        <ul class="planches" data-effet="eventail"><li style="--k:0"><a class="planche-vignette" id="planche-cheopstechnology-news" href="#planche-cheopstechnology-news" data-planche="planches/cheopstechnology-news" data-alt="Planche : newsletter de Cheops Technology" aria-label="Agrandir la planche : Planche : newsletter de Cheops Technology"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/cheopstechnology-news-1280.webp" srcset="/assets/images/planches/cheopstechnology-news-480.webp 480w, /assets/images/planches/cheopstechnology-news-1280.webp 1280w, /assets/images/planches/cheopstechnology-news-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:1"><a class="planche-vignette" id="planche-cheopstechnology-news-1" href="#planche-cheopstechnology-news-1" data-planche="planches/cheopstechnology-news-1" data-alt="Planche : newsletter de Cheops Technology, deuxième extrait" aria-label="Agrandir la planche : Planche : newsletter de Cheops Technology, deuxième extrait"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/cheopstechnology-news-1-1280.webp" srcset="/assets/images/planches/cheopstechnology-news-1-480.webp 480w, /assets/images/planches/cheopstechnology-news-1-1280.webp 1280w, /assets/images/planches/cheopstechnology-news-1-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:2"><a class="planche-vignette" id="planche-cheopstechnology-news-2" href="#planche-cheopstechnology-news-2" data-planche="planches/cheopstechnology-news-2" data-alt="Planche : brève de l&#39;expert, newsletter de Cheops Technology" aria-label="Agrandir la planche : Planche : brève de l&#39;expert, newsletter de Cheops Technology"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/cheopstechnology-news-2-1280.webp" srcset="/assets/images/planches/cheopstechnology-news-2-480.webp 480w, /assets/images/planches/cheopstechnology-news-2-1280.webp 1280w, /assets/images/planches/cheopstechnology-news-2-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li></ul>
+      </div>
+    </article><article class="fiche fiche--duo " id="cheops-technology" data-type="marketing">
+      <header class="fiche-tete">
+        <figure class="media logo-client fiche-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/cheops-technology-320.webp" srcset="/assets/images/logos/cheops-technology-160.webp 160w, /assets/images/logos/cheops-technology-320.webp 320w" sizes="120px" alt="" width="320" height="178" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Responsable marketing · 2017 – 2019 · Canéjan (33)</p>
+        <h2 data-anime="lignes">Cheops Technology</h2>
+        <p class="fiche-role">Responsable marketing groupe</p>
+        <p class="fiche-resume" data-anime>Quatorze agences en France, des partenaires comme HPE, Dell EMC, NetApp, VMware ou Microsoft, et des comités de direction trimestriels.</p>
+      </header>
+      <div class="fiche-missions">
+        <h3>Ce que j&#39;ai fait</h3>
+        <ul data-anime="cascade"><li>Management d&#39;une équipe : chef de projet, chargé de communication, assistant marketing</li><li>Plan marketing annuel et budget associé, avec la direction</li><li>Stratégie digitale : nouveau site cheops.fr sous Drupal, réseaux sociaux, campagnes digitales, outil d&#39;évaluation pour générer des leads qualifiés</li><li>Partenariats stratégiques : HPE, Dell EMC, Avaya, NetApp, Citrix, VMware, Veeam, Microsoft</li><li>Événements pour les 14 agences : séminaires, salons, afterworks, webinars, et le Kick Off 2018 pour 400 salariés et partenaires</li><li>Inauguration de l&#39;extension du siège à Canéjan, plus de 500 invités</li></ul>
+      </div>
+      <div class="fiche-tirages fiche-tirages--1"><figure class="tirage fiche-t fiche-t--0" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-cheops-800.webp" srcset="/assets/images/tirage-cheops-480.webp 480w, /assets/images/tirage-cheops-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Atelier de travail autour d&#39;une grande table, écrans au mur" width="800" height="575" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure></div>
+      <div class="fiche-planches">
+        <h3>Les planches <span>3</span></h3>
+        <ul class="planches" data-effet="eventail"><li style="--k:0"><a class="planche-vignette" id="planche-cheopstechnology-lauravitrac" href="#planche-cheopstechnology-lauravitrac" data-planche="planches/cheopstechnology-lauravitrac" data-alt="Planche : événementiel chez Cheops Technology" aria-label="Agrandir la planche : Planche : événementiel chez Cheops Technology"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/cheopstechnology-lauravitrac-1280.webp" srcset="/assets/images/planches/cheopstechnology-lauravitrac-480.webp 480w, /assets/images/planches/cheopstechnology-lauravitrac-1280.webp 1280w, /assets/images/planches/cheopstechnology-lauravitrac-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:1"><a class="planche-vignette" id="planche-cheopstechnology-lauravitrac-2" href="#planche-cheopstechnology-lauravitrac-2" data-planche="planches/cheopstechnology-lauravitrac-2" data-alt="Planche : événements et salons de Cheops Technology" aria-label="Agrandir la planche : Planche : événements et salons de Cheops Technology"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/cheopstechnology-lauravitrac-2-1280.webp" srcset="/assets/images/planches/cheopstechnology-lauravitrac-2-480.webp 480w, /assets/images/planches/cheopstechnology-lauravitrac-2-1280.webp 1280w, /assets/images/planches/cheopstechnology-lauravitrac-2-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:2"><a class="planche-vignette" id="planche-poste" href="#planche-poste" data-planche="planches/poste" data-alt="Planche : stratégie digitale de Cheops Technology" aria-label="Agrandir la planche : Planche : stratégie digitale de Cheops Technology"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/poste-1280.webp" srcset="/assets/images/planches/poste-480.webp 480w, /assets/images/planches/poste-1280.webp 1280w, /assets/images/planches/poste-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li></ul>
+      </div>
+    </article><article class="fiche fiche--duo fiche--inverse" id="bayern-automobiles" data-type="marketing">
+      <header class="fiche-tete">
+        <figure class="media logo-client fiche-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/bmw-mini-bayern-automobiles-320.webp" srcset="/assets/images/logos/bmw-mini-bayern-automobiles-160.webp 160w, /assets/images/logos/bmw-mini-bayern-automobiles-320.webp 320w" sizes="120px" alt="" width="320" height="148" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="fiche-type">Responsable marketing · 2015 – 2017 · Mérignac et La Teste-de-Buch (33)</p>
+        <h2 data-anime="lignes">BMW · MINI Bayern Automobiles</h2>
+        <p class="fiche-role">Responsable marketing et qualité</p>
+        <p class="fiche-resume" data-anime>Les concessions BMW, BMW M, BMW i et MINI du groupe PGA Motors (aujourd&#39;hui Emil Frey).</p>
+      </header>
+      <div class="fiche-missions">
+        <h3>Ce que j&#39;ai fait</h3>
+        <ul data-anime="cascade"><li>Plan marketing annuel de chaque service et pilotage du plan de communication</li><li>Budgets, fournisseurs et prestataires</li><li>Mesure de l&#39;impact avec les équipes commerciales : objectifs, indicateurs, reportings mensuels</li><li>Événements : lancement de la MINI Clubman (600 personnes), BMW Série 5 et MINI Countryman (750 personnes), BMW Golf Cup, journées d&#39;essais sur circuit</li><li>Partenariats : Girondins de Bordeaux, Union Bordeaux Bègles, Pin Galant, Festival du film de Pauillac</li><li>Politique qualité et suivi de la conformité des services</li></ul>
+      </div>
+      <div class="fiche-tirages fiche-tirages--2"><figure class="tirage fiche-t fiche-t--0" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-mini-800.webp" srcset="/assets/images/tirage-mini-480.webp 480w, /assets/images/tirage-mini-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Lancement d&#39;une BMW devant les invités d&#39;une soirée" width="800" height="527" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure><figure class="tirage fiche-t fiche-t--1" data-anime="rideau">
+  <figure class="media tirage-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tirage-bmw-chateau-800.webp" srcset="/assets/images/tirage-bmw-chateau-480.webp 480w, /assets/images/tirage-bmw-chateau-800.webp 800w" sizes="(max-width: 760px) 70vw, 24vw" alt="Une BMW garée devant la façade d&#39;un château" width="800" height="639" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</figure></div>
+      <div class="fiche-planches">
+        <h3>Les planches <span>2</span></h3>
+        <ul class="planches" data-effet="eventail"><li style="--k:0"><a class="planche-vignette" id="planche-bayernautomobiles-lauravitrac" href="#planche-bayernautomobiles-lauravitrac" data-planche="planches/bayernautomobiles-lauravitrac" data-alt="Planche : lancements et soirées de Bayern Automobiles" aria-label="Agrandir la planche : Planche : lancements et soirées de Bayern Automobiles"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/bayernautomobiles-lauravitrac-1280.webp" srcset="/assets/images/planches/bayernautomobiles-lauravitrac-480.webp 480w, /assets/images/planches/bayernautomobiles-lauravitrac-1280.webp 1280w, /assets/images/planches/bayernautomobiles-lauravitrac-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li style="--k:1"><a class="planche-vignette" id="planche-bayernautomobiles-lauravitrac-2" href="#planche-bayernautomobiles-lauravitrac-2" data-planche="planches/bayernautomobiles-lauravitrac-2" data-alt="Planche : événements de Bayern Automobiles" aria-label="Agrandir la planche : Planche : événements de Bayern Automobiles"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/planches/bayernautomobiles-lauravitrac-2-1280.webp" srcset="/assets/images/planches/bayernautomobiles-lauravitrac-2-480.webp 480w, /assets/images/planches/bayernautomobiles-lauravitrac-2-1280.webp 1280w, /assets/images/planches/bayernautomobiles-lauravitrac-2-2000.webp 2000w" sizes="220px" alt="" width="1280" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li></ul>
+      </div>
+    </article>
+    <div class="fiches-courtes">
+      <article class="fiche-courte" id="ynov" data-type="conseil">
+        <figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/ynov-320.webp" srcset="/assets/images/logos/ynov-160.webp 160w, /assets/images/logos/ynov-320.webp 320w" sizes="120px" alt="" width="320" height="128" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div><p class="fiche-type">Mission de conseil · Août – décembre 2023</p><h2 data-anime="lignes">YNOV</h2><p>Accompagnement éditorial · nouveau site internet</p></div>
+      </article><article class="fiche-courte" id="cbs" data-type="conseil">
+        <figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/logos/c-b-s-consulting-320.webp" srcset="/assets/images/logos/c-b-s-consulting-160.webp 160w, /assets/images/logos/c-b-s-consulting-320.webp 320w" sizes="120px" alt="" width="320" height="102" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div><p class="fiche-type">Mission de conseil · 2007 – 2009</p><h2 data-anime="lignes">C.B.S · Consulting Bernard Sabbah</h2><p>Communication et marketing</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="fin-bande fond-nuit" id="fin">
+  <div class="conteneur fin-bande-int">
+    <svg class="fin-bande-dessin" viewBox="0 0 120 90" aria-hidden="true" data-visuel data-fx="trace"><path d="M10 26 L40 26 L48 14 L72 14 L80 26 L110 26 L110 80 L10 80 Z M60 34 C 46 34 38 44 38 54 C 38 64 46 72 60 72 C 74 72 82 64 82 54 C 82 44 74 34 60 34 Z M60 44 C 54 44 50 48 50 54 M96 34 L102 34" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <p class="fin-bande-titre" data-anime="mots">Votre projet sera peut-être le prochain tirage.</p>
+    <p data-anime><a href="/contact" class="bouton" data-libelle="Contact">Écrire à Laura</a></p>
+  </div>
+</section>
+<div class="visionneuse" data-visionneuse data-recouvrement role="dialog" aria-modal="true" aria-label="Planche agrandie" hidden>
+  <figure class="visionneuse-cadre"><figcaption data-visionneuse-legende></figcaption></figure>
+  <button type="button" class="rond visionneuse-fermer" data-visionneuse-fermer aria-label="Fermer"><span aria-hidden="true">×</span></button>
+  <button type="button" class="rond visionneuse-prec" data-visionneuse-prec aria-label="Planche précédente"><span aria-hidden="true">‹</span></button>
+  <button type="button" class="rond visionneuse-suiv" data-visionneuse-suiv aria-label="Planche suivante"><span aria-hidden="true">›</span></button>
+</div>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Laura Vitrac</p>
+      <p>communication &amp; marketing<br>Bordeaux · Paris</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="mailto:contact@lauravitrac.fr">contact@lauravitrac.fr</a></p>
+      <ul class="pied-reseaux"><li><a href="https://fr.linkedin.com/in/laura-vitrac-131a87127" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/laura_vitrac" target="_blank" rel="noopener">Instagram</a></li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/enseignement" data-libelle="Enseignement">Enseignement</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette réalisée pour présenter une nouvelle version du site. Formulaires simulés : rien n&#39;est envoyé.</p><p>© 2026 Laura Vitrac</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lauravitrac.fr">Écrire</a>
+  <a href="/contact" class="bouton" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

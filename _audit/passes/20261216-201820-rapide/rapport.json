@@ -1,0 +1,930 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "9.9 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "header > div.entete-rangee > a.entete-logo > span.logo-metier:nth-of-type(2) « communication & marketing »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-bas:nth-of-type(5) > span.verso-tampon « RÉALISATION »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « MyTraiteur · 2020 – 2022 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Caviar d'Aquitaine · depuis 2022 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Cheops Technology · 2017 – 2019 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Château Jean Voisin · 2022 – 2023 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Château Jean Voisin · 2022 – 2023 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Caviar d'Aquitaine · depuis 2022 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « MyTraiteur · 2020 – 2022 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Château Jean Voisin · 2022 – 2023 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#realisations « MES RÉALISATIONS Derrière chaque image, une straté »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-lignes:nth-of-type(4) > span:nth-of-type(2) « Cinq réseaux sociaux animés »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#realisations « MES RÉALISATIONS Derrière chaque image, une straté »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-lignes:nth-of-type(4) > span:nth-of-type(1) « Newsletter mensuelle, de la ligne éditoriale aux a »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#realisations « MES RÉALISATIONS Derrière chaque image, une straté »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-lignes:nth-of-type(4) > span:nth-of-type(3) « Lancements et inaugurations »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#realisations « MES RÉALISATIONS Derrière chaque image, une straté »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-lignes:nth-of-type(4) > span:nth-of-type(2) « Événements pour les 14 agences »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Cheops Technology · 2017 – 2019 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Caviar d'Aquitaine · depuis 2022 »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « Cheops Technology · 2017 – 2019 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.recto:nth-of-type(1) > span.recto-legende « MyTraiteur · 2020 – 2022 »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par section#debut > div.ouv-table:nth-of-type(2) > span.lueur",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte:nth-of-type(1) > p.ouv-info:nth-of-type(4) « Depuis plus de 15 ans · Bordeaux et Paris »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par span.face.recto:nth-of-type(1) > figure.media.recto-photo > picture > img",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(2) > button.carte-tirage-bouton « Château Jean Voisin · 2022 – 2023 2022 – 2023 · Sa »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par span.face.recto:nth-of-type(1) > figure.media.recto-photo > picture > img",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(3) > button.carte-tirage-bouton « MyTraiteur · 2020 – 2022 2020 – 2022 · Bordeaux My »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par span.face.recto:nth-of-type(1) > figure.media.recto-photo > picture > img",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(4) > button.carte-tirage-bouton « Cheops Technology · 2017 – 2019 2017 – 2019 · Cané »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : aria-prohibited-attr",
+      "detail": "Elements must only use permitted ARIA attributes",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".machine",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.bande-tirages > div.bande-piste > figure.tirage.bande-t",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.bande-piste > figure.tirage.bande-t > figure.media.tirage-photo",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.tirage-photo > picture > img « Deux boîtes de caviar ouvertes, tenues à »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.tirage-photo > picture > img « Pelle et échelle posées devant les cuves »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.tirage-photo > picture > img « Plateau-repas MyTraiteur présenté dans u »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.tirage-photo > picture > img « Lancement d'une BMW devant les invités d »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /realisations",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.tirage-photo > picture > img « Cuve inox marquée à la craie « 2021 », r »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > button.rond:nth-of-type(1) « ‹ »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > p.moment-compte « 1 sur 6 »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > button.rond:nth-of-type(2) « › »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#realisations > div.moment-grille > div.moment-pied:nth-of-type(2) > a.bouton.bouton--clair « Voir la réalisation »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 15 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(1) > button.carte-tirage-bouton « Caviar d'Aquitaine · depuis 2022 Depuis 2022 · Nou »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > button.rond:nth-of-type(1) « ‹ »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > p.moment-compte « 1 sur 6 »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > button.rond:nth-of-type(2) « › »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#realisations > div.moment-grille > div.moment-pied:nth-of-type(2) > a.bouton.bouton--clair « Voir la réalisation »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 18 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(1) > button.carte-tirage-bouton « Caviar d'Aquitaine · depuis 2022 Depuis 2022 · Nou »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > button.rond:nth-of-type(1) « ‹ »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > p.moment-compte « 1 sur 6 »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.moment-pied:nth-of-type(2) > div.moment-nav > button.rond:nth-of-type(2) « › »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 20 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#realisations > div.moment-grille > div.moment-pied:nth-of-type(2) > a.bouton.bouton--clair « Voir la réalisation »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 8 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(2) > button.carte-tirage-bouton « Château Jean Voisin · 2022 – 2023 2022 – 2023 · Sa »",
+      "lieux": [
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 27 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(1) > button.carte-tirage-bouton « Caviar d'Aquitaine · depuis 2022 Depuis 2022 · Nou »",
+      "lieux": [
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 4 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "épinglé",
+      "selecteur": "span.face.recto:nth-of-type(1) > figure.media.recto-photo > picture > img",
+      "lieux": [
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 8 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(2) > button.carte-tirage-bouton « Château Jean Voisin · 2022 – 2023 2022 – 2023 · Sa »",
+      "lieux": [
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 33 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(1) > button.carte-tirage-bouton « Caviar d'Aquitaine · depuis 2022 Depuis 2022 · Nou »",
+      "lieux": [
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "caché sous l'en-tête de 8 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "épinglé",
+      "selecteur": "div.moment-grille > div.pile:nth-of-type(1) > article.carte-tirage:nth-of-type(2) > button.carte-tirage-bouton « Château Jean Voisin · 2022 – 2023 2022 – 2023 · Sa »",
+      "lieux": [
+        "1366×768 épinglé"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "visuel provisoire encore en place",
+      "detail": "4 image(s) : grok/chambre-noire, grok/atelier-bureau, grok/micro-pupitre, grok/bac-revelateur (poser les vraies images puis relancer produire.mjs)",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte:nth-of-type(1) > p.surtitre:nth-of-type(1) « LAURA VITRAC · COMMUNICATION & MARKETING »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-table:nth-of-type(2) > figure.tirage.ouv-t:nth-of-type(1) > figcaption.tirage-legende « Château Jean Voisin »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-table:nth-of-type(2) > figure.tirage.ouv-t:nth-of-type(2) > figcaption.tirage-legende « Caviar d'Aquitaine »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-table:nth-of-type(2) > figure.tirage.ouv-t:nth-of-type(3) > figcaption.tirage-legende « Au chai · Château Jean Voisin »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#realisations > div.moment-grille > header.moment-tete > p.surtitre:nth-of-type(1) « MES RÉALISATIONS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-annees:nth-of-type(1) « Depuis 2022 · Nouvelle-Aquitaine »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-annees:nth-of-type(1) « 2022 – 2023 · Saint-Émilion Grand Cru »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-annees:nth-of-type(1) « 2020 – 2022 · Bordeaux »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "button.carte-tirage-bouton > span.carte-tirage-int > span.face.verso:nth-of-type(2) > span.verso-annees:nth-of-type(1) « 2017 – 2019 · Canéjan »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.metiers-liste > li.metier:nth-of-type(1) > figure.tirage.metier-t > figcaption.tirage-legende « Caviar d'Aquitaine »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.metiers-liste > li.metier:nth-of-type(2) > figure.tirage.metier-t > figcaption.tirage-legende « Bayern Automobiles »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.metier:nth-of-type(3) > figure.tirage.metier-t > figure.media.tirage-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.metiers-liste > li.metier:nth-of-type(3) > figure.tirage.metier-t > figcaption.tirage-legende « Enseignement »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.metiers-liste > li.metier:nth-of-type(4) > figure.tirage.metier-t > figcaption.tirage-legende « Les Aurores Nocturnes »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#aurores > div.conteneur.aurores-grille > figure.tirage.aurores-t > figcaption.tirage-legende « Les Aurores Nocturnes · depuis 2020 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#aurores > div.conteneur.aurores-grille > div.aurores-texte > p.surtitre:nth-of-type(1) « ÉCRITURE ET PHOTOGRAPHIE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appel > figure.media.appel-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#references « Ils m'ont fait confiance Entreprises, domaines et  »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "entourer : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.services-liste",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 6,
+    "films d’ouverture": 2,
+    "films de transition": 2,
+    "bords de l’écran": 1,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 1,
+    "liens et boutons": 1,
+    "liens profonds": 6,
+    "liens vers la page en cours": 1,
+    "changements de hauteur": 1,
+    "tient dans l’écran": 2,
+    "fluidité": 2,
+    "défilement selon l’appareil": 5,
+    "mouvement": 2,
+    "effets du plan": 16,
+    "souris immobile": 1,
+    "vitesse": 1,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 7 étape(s) notée(s), 52 min de travail pour 65 min de budget, 16 min d’attente de l’utilisateur.",
+    "Journal : « analyse, bibliothèque et questions » 23 min pour 15 prévues.",
+    "Audit rapide : étapes lourdes sur /.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2725 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2755 ms depuis le premier octet",
+    "Bords de l’écran : 96 images d’intro, 5 de voile et 22 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 333, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1369, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 9 section(s) sur 9 bougent au défilement",
+    "mouvement / 390×844 : 9 section(s) sur 9 bougent au défilement",
+    "Vitesse / : 0.41 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

@@ -1,0 +1,244 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Prendre rendez-vous",
+    "actionCourte": "Rendez-vous",
+    "ecrire": "Écrire",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette réalisée pour présenter une nouvelle version du site. Formulaires simulés : rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "communication & marketing",
+    "metier": "communication & marketing",
+    "villes": "Bordeaux · Paris",
+    "suivre": "Suivre",
+    "legal": "Mentions légales · Politique de confidentialité : à compléter",
+    "droits": "© 2026 Laura Vitrac",
+    "contactTitre": "Contact"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Laura Vitrac · communication & marketing, Bordeaux et Paris",
+      "description": "Consultante en communication et marketing depuis plus de 15 ans : stratégie, réseaux sociaux, newsletters, événements. Bordeaux et Paris.",
+      "nav": "Accueil",
+      "partageAlt": "Laura Vitrac, communication et marketing : un tirage noir et blanc du chai de Château Jean Voisin",
+      "accroche": "Une communication profondément à votre image"
+    },
+    "realisations": {
+      "titre": "Réalisations · Laura Vitrac",
+      "description": "Caviar d'Aquitaine, Château Jean Voisin, MyTraiteur, Cheops Technology, Bayern Automobiles : missions de conseil et postes de responsable marketing.",
+      "nav": "Réalisations",
+      "partageAlt": "Les réalisations de Laura Vitrac, en tirages noir et blanc",
+      "accroche": "Missions de conseil et postes de responsable marketing"
+    },
+    "enseignement": {
+      "titre": "Enseignement supérieur · Laura Vitrac",
+      "description": "Plus de 1 500 heures d'enseignement : prise de parole en public, planning stratégique, performance marketing, prospective. ISIC, ISEG, Campus Diderot, Euridis.",
+      "nav": "Enseignement",
+      "partageAlt": "Laura Vitrac, intervenante en enseignement supérieur",
+      "accroche": "Plus de 1 500 heures d'enseignement supérieur"
+    },
+    "a-propos": {
+      "titre": "À propos · Laura Vitrac",
+      "description": "Quinze ans de communication, six valeurs, et un projet d'écriture et de photographie : Les Aurores Nocturnes.",
+      "nav": "À propos",
+      "partageAlt": "Portrait de Laura Vitrac en noir et blanc",
+      "accroche": "Création, engagement et rencontres"
+    },
+    "contact": {
+      "titre": "Contact · Laura Vitrac",
+      "description": "Écrire à Laura Vitrac, consultante en communication et marketing à Bordeaux et Paris : contact@lauravitrac.fr.",
+      "nav": "Contact",
+      "partageAlt": "Contact de Laura Vitrac, communication et marketing",
+      "accroche": "De vous à moi"
+    },
+    "404": {
+      "titre": "Page introuvable · Laura Vitrac",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Laura Vitrac · communication & marketing",
+      "titre": "Une communication profondément à votre image",
+      "texte": "Consultante, responsable marketing, enseignante, autrice et photographe : depuis plus de 15 ans, j'aide les entreprises à raconter ce qui les anime.",
+      "action": "Parlons de votre projet",
+      "action2": "Voir les réalisations",
+      "info": "Depuis plus de 15 ans · Bordeaux et Paris",
+      "altDessus": "Thermomètre de cuve dans le chai de Château Jean Voisin, en noir et blanc"
+    },
+    "manifeste": {
+      "citation": "Nous avons inventé autrui comme autrui nous a inventé. Nous avions besoin l'un de l'autre.",
+      "auteur": "Paul Éluard",
+      "texte1": "Ma profession est ma passion. J'aime profondément mon métier, ou plutôt mes métiers.",
+      "texte2": "Les rencontres enrichissantes et les projets engageants animent ma vie depuis plus de 15 ans.",
+      "signature": "Laura"
+    },
+    "moment": {
+      "surtitre": "Mes réalisations",
+      "titre": "Derrière chaque image, une stratégie",
+      "consigne": "Retournez le tirage",
+      "consigneTactile": "Touchez le tirage pour le retourner",
+      "retourner": "Retourner le tirage",
+      "suivant": "Tirage suivant",
+      "precedent": "Tirage précédent",
+      "voir": "Voir la réalisation",
+      "tout": "Toutes les réalisations",
+      "index": "Les tirages",
+      "sur": "sur"
+    },
+    "metiers": {
+      "titre": "Quatre métiers, une même attention",
+      "texte": "Chaque métier nourrit l'autre : le terrain de la responsable marketing, le regard de la photographe, la plume de l'autrice, la transmission de l'enseignante.",
+      "m1": "Consultante en communication et marketing",
+      "m1t": "Diagnostic, stratégie, réseaux sociaux, newsletters et événements, pour les entreprises de Bordeaux et de Paris.",
+      "m2": "Responsable marketing",
+      "m2t": "Cheops Technology et Bayern Automobiles : équipes, budgets, partenaires et événements.",
+      "m3": "Intervenante en enseignement supérieur",
+      "m3t": "Prise de parole en public, planning stratégique, performance marketing, prospective.",
+      "m4": "Écriture et photographie",
+      "m4t": "Les Aurores Nocturnes, un projet de textes et de photographies de nuit, depuis 2020.",
+      "voir": "En savoir plus"
+    },
+    "services": {
+      "titre": "Ce que je fais pour vous",
+      "s1": "Le diagnostic",
+      "s1mot": "diagnostic",
+      "s1t": "Un état des lieux de votre communication : ce qui fonctionne, ce qui manque, ce qui vous ressemble.",
+      "s2": "La stratégie",
+      "s2mot": "stratégie",
+      "s2t": "À court, moyen et long terme : objectifs clairs, ligne éditoriale, calendrier et indicateurs de performance.",
+      "s3": "La gestion de projet",
+      "s3mot": "gestion de projet",
+      "s3t": "Planning, contenus, prestataires, budgets et événements, jusqu'au bout.",
+      "action": "Demander un diagnostic"
+    },
+    "chiffres": {
+      "titre": "En chiffres",
+      "texte": "Quinze ans de terrain, du lancement d'une voiture à l'amphithéâtre."
+    },
+    "references": {
+      "titre": "Ils m'ont fait confiance",
+      "texte": "Entreprises, domaines et écoles, à Bordeaux et à Paris."
+    },
+    "aurores": {
+      "surtitre": "Écriture et photographie",
+      "titre": "Les Aurores Nocturnes",
+      "extrait": "Ivres de liberté, libres d'ivresse, aux échos des voix feutrées, résonnent les cœurs enivrés.",
+      "texte": "Depuis 2020, un projet de textes et de photographies de nuit. Un roman est en cours d'écriture.",
+      "action": "Découvrir le projet"
+    },
+    "appel": {
+      "citation": "Il n'y a pas de hasard. Il n'y a que des rendez-vous.",
+      "auteur": "Paul Éluard",
+      "texte": "Parlez-moi de votre projet, de votre marque, de ce qui vous anime.",
+      "action": "Prendre rendez-vous"
+    }
+  },
+  "realisations": {
+    "surtitre": "Réalisations · 2007 à aujourd'hui",
+    "titre": "Réalisations",
+    "texte": "Six missions de conseil et deux postes de responsable marketing. Les images sont tirées de mes planches : ouvrez-les.",
+    "info": "8 références · conseil, marketing, événementiel",
+    "action": "Demander un premier échange",
+    "filtres": "Filtrer les réalisations",
+    "tout": "Tout",
+    "conseil": "Conseil",
+    "marketing": "Responsable marketing",
+    "typeConseil": "Mission de conseil",
+    "typeMarketing": "Responsable marketing",
+    "missions": "Ce que j'ai fait",
+    "planches": "Les planches",
+    "ouvrir": "Agrandir la planche",
+    "sansDetail": "Le détail de cette mission sera ajouté.",
+    "visionneuse": "Planche agrandie",
+    "fermer": "Fermer",
+    "suivante": "Planche suivante",
+    "precedente": "Planche précédente",
+    "fin": "Votre projet sera peut-être le prochain tirage.",
+    "finAction": "Écrire à Laura"
+  },
+  "enseignement": {
+    "surtitre": "Intervenante en enseignement supérieur",
+    "titre": "Transmettre",
+    "chiffre": "1 500 h",
+    "chiffreLegende": "+ de 1 500 heures d'enseignement",
+    "texte": "Depuis plusieurs années, j'interviens dans des établissements d'enseignement supérieur, très heureuse de partager les savoirs et d'accompagner des étudiants engagés.",
+    "info": "ISEG depuis 2021 · ISIC depuis 2022",
+    "action": "Proposer une intervention",
+    "altMicro": "Micro ancien devant un pupitre de bois",
+    "pedagogie": "Une pédagogie active",
+    "pedagogieTexte": "L'esprit critique, l'analyse et l'adaptation pour mieux comprendre afin de mieux agir. Prendre en compte la personnalité de chaque étudiant, ses soft skills, pour qu'il s'épanouisse dans sa singularité.",
+    "citation": "Derrière chaque acte de communication, il y a avant tout une femme, un homme. Être soi, pleinement soi.",
+    "ecoles": "Les établissements",
+    "amphiTitre": "150 étudiants par an",
+    "amphiTexte": "À l'université, j'accompagne chaque année une promotion de Licence 3 dans une matière essentielle pour s'exprimer pleinement : la prise de parole en public.",
+    "amphiLegende": "Une place par étudiant : 150 par an, 129 heures de septembre à décembre.",
+    "matieres": "À l'ISEG, du Bachelor au Master",
+    "coach": "Coach des business games, des project weeks et des workshops avec des marques : Coosto, Meetic, JCDecaux, Lacoste, Coca-Cola, Bernard Magrez, Microsoft…",
+    "coach2": "Coach des projets entrepreneuriaux en Master 1 et Master 2.",
+    "fin": "Une école, un module, un workshop ?",
+    "finTexte": "Je construis des interventions sur la prise de parole, le planning stratégique et la performance marketing.",
+    "finAction": "Proposer une intervention"
+  },
+  "apropos": {
+    "surtitre": "À propos",
+    "titre": "Laura Vitrac",
+    "texte": "Un mélange heureux et harmonieux de création, d'engagement et de rencontres, où chaque passion contribue à enrichir l'autre.",
+    "info": "Bordeaux · Paris",
+    "action": "Écrire à Laura",
+    "altPortrait": "Portrait de Laura Vitrac en noir et blanc",
+    "motsTitre": "Quelques mots",
+    "mots1": "Depuis plus de 15 ans, j'exerce un métier passion : consultante en communication et marketing (audiovisuel, agriculture, hôtellerie, automobile, spectacle, éducation), mais aussi responsable marketing et communication chez Cheops Technology et chez Bayern Automobiles.",
+    "mots2": "Passionnée par la créativité sous toutes ses formes, design, écriture, photographie, j'accompagne les entreprises pour une communication profondément à leur image, en répondant au « why » qui les anime.",
+    "mots3": "Être aux côtés des jeunes me tient aussi particulièrement à cœur : les aider à trouver leur voie, à utiliser leur voix.",
+    "valeursTitre": "Mes valeurs",
+    "parcoursTitre": "Le parcours",
+    "auroresTitre": "Les Aurores Nocturnes",
+    "auroresTexte": "Un projet d'écriture et de photographie, depuis 2020. Des nuits en noir et blanc, des textes courts, et un roman en cours de rédaction.",
+    "auroresAction": "Voir le compte Instagram du projet",
+    "fin": "Une rencontre commence souvent par un message.",
+    "finAction": "Écrire à Laura"
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titre": "De vous à moi",
+    "texte": "Un projet, une question, une intervention en école : écrivez-moi.",
+    "citation": "Il n'y a pas de hasard. Il n'y a que des rendez-vous.",
+    "info": "contact@lauravitrac.fr",
+    "altBureau": "Bureau vu de haut : stylo plume, tirages retournés et loupe",
+    "formTitre": "Votre message",
+    "prenom": "Prénom",
+    "nom": "Nom",
+    "email": "E-mail",
+    "tel": "Téléphone (facultatif)",
+    "sujet": "Votre demande",
+    "sujetConseil": "Un projet de communication",
+    "sujetDiagnostic": "Un diagnostic",
+    "sujetEnseignement": "Une intervention en école",
+    "sujetAutre": "Autre chose",
+    "message": "Votre message",
+    "donnees": "Vos coordonnées servent seulement à vous répondre. <a href=\"#confidentialite\">Politique de confidentialité</a> : à compléter.",
+    "envoyer": "Envoyer le message",
+    "ecrire": "Écrire directement",
+    "villesTitre": "Entre Bordeaux et Paris",
+    "villesTexte": "Basée entre les deux villes, j'accompagne des entreprises à Bordeaux comme à Paris.",
+    "reseaux": "Me suivre",
+    "confidentialite": "La politique de confidentialité sera fournie par Laura Vitrac avant la mise en ligne."
+  },
+  "introuvable": {
+    "titre": "Ce tirage ne s'est pas révélé",
+    "texte": "La page que vous cherchez n'existe pas ou plus. Reprenons depuis l'accueil.",
+    "retour": "Retour à l'accueil",
+    "alt": "Bac de révélateur sous la lumière rouge, feuille encore blanche"
+  }
+}

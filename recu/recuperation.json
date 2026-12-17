@@ -1,0 +1,1650 @@
+{
+  "site": "https://www.lauravitrac.fr/home",
+  "date": "2026-12-16T18:27:19.385Z",
+  "pages": [
+    "https://www.lauravitrac.fr/home",
+    "https://www.lauravitrac.fr/contact",
+    "https://www.lauravitrac.fr/projects",
+    "https://www.lauravitrac.fr/studio",
+    "https://www.lauravitrac.fr/privacy-policy",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+    "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur",
+    "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles",
+    "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/residential-green-building",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ynov",
+    "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/cbs-consulting-bernard-sabbah",
+    "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur/universite%CC%81-bordeaux-montaigne-isic",
+    "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur/iseg-e%CC%81cole-de-marketing-communication-digital-inside",
+    "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur/euridis-business-school-e%CC%81cole-de-commerce-btob-et-digital-business",
+    "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur/diderot-education-e%CC%81coles-egpn-ednh",
+    "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/cheops-technology",
+    "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/bmw-mini-bayern-automobiles",
+    "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes"
+  ],
+  "images": [
+    {
+      "fichier": "consultante-communication.png",
+      "nom": "consultante-communication",
+      "origine": "https://static.wixstatic.com/media/9983b5_8db87f34f4844ab1b3a0f73be0f54d0c~mv2.png",
+      "page": "https://www.lauravitrac.fr/home",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Accueil | Laura Vitrac",
+        "fichier_origine": "Consultante-Communication"
+      },
+      "largeur": 1408,
+      "hauteur": 1412,
+      "poids": 2596181,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "intervenante-enseignement-superieur.png",
+      "nom": "intervenante-enseignement-superieur",
+      "origine": "https://static.wixstatic.com/media/9983b5_21c59085471d4da6a6a64c0841f7b51b~mv2.png",
+      "page": "https://www.lauravitrac.fr/home",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "legende": "",
+        "titre": "",
+        "section": "CONSULTANTE EN COMMUNICATION ET MARKETING",
+        "page": "Accueil | Laura Vitrac",
+        "fichier_origine": "enseignement"
+      },
+      "largeur": 1334,
+      "hauteur": 1330,
+      "poids": 2378685,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "experiences-professionnelles.png",
+      "nom": "experiences-professionnelles",
+      "origine": "https://static.wixstatic.com/media/9983b5_9176e35ae2f448049a23b773e72a124f~mv2.png",
+      "page": "https://www.lauravitrac.fr/home",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Expériences professionnelles - Responsable Marketing -> DÉCOUVRIR",
+        "legende": "",
+        "titre": "",
+        "section": "INTERVENANTE EN ENSEIGNEMENT SUPÉRIEUR",
+        "page": "Accueil | Laura Vitrac",
+        "fichier_origine": ""
+      },
+      "largeur": 1452,
+      "hauteur": 980,
+      "poids": 1308299,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ecriture-photographie-decouvrir.png",
+      "nom": "ecriture-photographie-decouvrir",
+      "origine": "https://static.wixstatic.com/media/9983b5_3050d4c38262484ab3d2e54871ee2d4d~mv2.png",
+      "page": "https://www.lauravitrac.fr/home",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Écriture & Photographie -> DÉCOUVRIR",
+        "legende": "",
+        "titre": "",
+        "section": "ÉCRITURE & PHOTOGRAPHIE",
+        "page": "Accueil | Laura Vitrac",
+        "fichier_origine": "ecriture_edited"
+      },
+      "largeur": 826,
+      "hauteur": 704,
+      "poids": 217500,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "pauleluard.png",
+      "nom": "pauleluard",
+      "origine": "https://static.wixstatic.com/media/9983b5_e383e064ad0f4b94855ef6c9f059a345~mv2.png",
+      "page": "https://www.lauravitrac.fr/home",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Accueil | Laura Vitrac",
+        "fichier_origine": "PaulEluard"
+      },
+      "largeur": 930,
+      "hauteur": 204,
+      "poids": 33983,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "architecture-moderne.jpg",
+      "nom": "architecture-moderne",
+      "origine": "https://static.wixstatic.com/media/11062b_92cba8036d8a45fdb1669fdc2fd26536~mv2.jpg",
+      "page": "https://www.lauravitrac.fr/contact",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "CONTACT",
+        "fichier_origine": "Architecture moderne "
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 6000,
+      "hauteur_origine": 4000,
+      "poids": 159373,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cuir-noir.jpg",
+      "nom": "cuir-noir",
+      "origine": "https://static.wixstatic.com/media/6ac6785e778d4014951f73b554759e33.jpg",
+      "page": "https://www.lauravitrac.fr/projects",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Mes réalisations | Laura Vitrac",
+        "fichier_origine": "Cuir noir"
+      },
+      "largeur": 1920,
+      "hauteur": 1080,
+      "poids": 701807,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "trou-noir.jpg",
+      "nom": "trou-noir",
+      "origine": "https://static.wixstatic.com/media/11062b_2e219d80edf640b2baee3e72bb371ef4~mv2.jpg",
+      "page": "https://www.lauravitrac.fr/studio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "QUELQUES MOTS...",
+        "fichier_origine": "Trou noir"
+      },
+      "largeur": 2000,
+      "hauteur": 1125,
+      "largeur_origine": 3840,
+      "hauteur_origine": 2160,
+      "poids": 238225,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "laura-vitrac-2024.jpg",
+      "nom": "laura-vitrac-2024",
+      "origine": "https://static.wixstatic.com/media/9983b5_d39d932e3c3e4c96b3c0a8e5f260b054~mv2.jpg",
+      "page": "https://www.lauravitrac.fr/studio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "MES VALEURS",
+        "page": "QUELQUES MOTS...",
+        "fichier_origine": "Laura-Vitrac-2024"
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 439411,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateau-jean-voisin.png",
+      "nom": "chateau-jean-voisin",
+      "origine": "https://static.wixstatic.com/media/9983b5_28530e0ee6014757a35be0a6e584d735~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CHÂTEAU JEAN VOISIN",
+        "legende": "",
+        "titre": "",
+        "section": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "page": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 218762,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviar-aquitaine.png",
+      "nom": "caviar-aquitaine",
+      "origine": "https://static.wixstatic.com/media/9983b5_478cbcf59418445184cdb1f2033eb8ed~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CAVIAR D'AQUITAINE",
+        "legende": "",
+        "titre": "",
+        "section": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "page": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 246360,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cheops-technology.png",
+      "nom": "cheops-technology",
+      "origine": "https://static.wixstatic.com/media/9983b5_56509efd30b34f95bfa99b92afe80f96~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CHEOPS TECHNOLOGY",
+        "legende": "",
+        "titre": "",
+        "section": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "page": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 156226,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-bordeaux.png",
+      "nom": "mytraiteur-bordeaux",
+      "origine": "https://static.wixstatic.com/media/9983b5_2eab0441274a4a279e52f01d32c6c899~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MYTRAITEUR - Bordeaux",
+        "legende": "",
+        "titre": "",
+        "section": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "page": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 97907,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "c-b-s-consulting.png",
+      "nom": "c-b-s-consulting",
+      "origine": "https://static.wixstatic.com/media/9983b5_7a47374ad5c445ac9090c2e09368358e~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "C.B.S - Consulting Bernard Sabbah",
+        "legende": "",
+        "titre": "",
+        "section": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "page": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 1266,
+      "hauteur": 1014,
+      "poids": 55542,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ynov.png",
+      "nom": "ynov",
+      "origine": "https://static.wixstatic.com/media/9983b5_afc6309a3aee42f5ad425cbc8d227d8c~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "YNOV",
+        "legende": "",
+        "titre": "",
+        "section": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "page": "Consultante en communication et marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 1258,
+      "hauteur": 1010,
+      "poids": 63600,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "euridis-business-school-ecole.png",
+      "nom": "euridis-business-school-ecole",
+      "origine": "https://static.wixstatic.com/media/9983b5_244f0f3550f5489e8fd16ce04475b704~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Euridis Business School - École de commerce BtoB et Digital Business",
+        "legende": "",
+        "titre": "",
+        "section": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "page": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 1800,
+      "hauteur": 1272,
+      "poids": 157469,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "diderot-education-ecoles-egpn.png",
+      "nom": "diderot-education-ecoles-egpn",
+      "origine": "https://static.wixstatic.com/media/9983b5_a639386ed751423da482ed47dd1ce5b9~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Diderot Education - Écoles EGPN / EDNH",
+        "legende": "",
+        "titre": "",
+        "section": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "page": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 1802,
+      "hauteur": 1268,
+      "poids": 76673,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "universite-bordeaux-montaigne-isic.png",
+      "nom": "universite-bordeaux-montaigne-isic",
+      "origine": "https://static.wixstatic.com/media/9983b5_6b01a2db5ead42bbb591ef77a8ed1fdb~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Université Bordeaux Montaigne - ISIC",
+        "legende": "",
+        "titre": "",
+        "section": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "page": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 1794,
+      "hauteur": 1264,
+      "poids": 145102,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "iseg-ecole-marketing-communication.png",
+      "nom": "iseg-ecole-marketing-communication",
+      "origine": "https://static.wixstatic.com/media/9983b5_19a7859bcab746a4bac534ea34e81495~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/intervenante-en-enseignement-supe%CC%81rieur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ISEG - École de marketing, communication, digital inside",
+        "legende": "",
+        "titre": "",
+        "section": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "page": "Intervenante en enseignement supérieur -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 1680,
+      "hauteur": 1178,
+      "poids": 159611,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "bmw-mini-bayern-automobiles.png",
+      "nom": "bmw-mini-bayern-automobiles",
+      "origine": "https://static.wixstatic.com/media/9983b5_a3b7327077844dc09c8d12feb4ed45b6~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "BMW / MINI BAYERN AUTOMOBILES",
+        "legende": "",
+        "titre": "",
+        "section": "Expériences professionnelles - Responsable Marketing -> DÉCOUVRIR",
+        "page": "Expériences professionnelles - Responsable Marketing -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 158589,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "aurores-nocturnes.png",
+      "nom": "aurores-nocturnes",
+      "origine": "https://static.wixstatic.com/media/9983b5_63fe6bddda934602a19c614d786755de~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Les Aurores Nocturnes",
+        "legende": "",
+        "titre": "",
+        "section": "Écriture & Photographie -> DÉCOUVRIR",
+        "page": "Écriture & Photographie -> DÉCOUVRIR",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "poids": 126373,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux.png",
+      "nom": "caviaraquitaine-reseauxsociaux",
+      "origine": "https://static.wixstatic.com/media/9983b5_a19c298d5975433ca93f8719bcbf4bf9~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-LauraVitrac-1",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2276658,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-2.png",
+      "nom": "caviaraquitaine-reseauxsociaux-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_9d322243050143c0a6f021e078a8d435~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-LauraVitrac-2",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 535041,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-3.png",
+      "nom": "caviaraquitaine-reseauxsociaux-3",
+      "origine": "https://static.wixstatic.com/media/9983b5_fbc8b954430d426d883149d1c266745f~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-Photographies-LauraVitrac-1",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2532059,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-wording.png",
+      "nom": "caviaraquitaine-reseauxsociaux-wording",
+      "origine": "https://static.wixstatic.com/media/9983b5_2f5069b97e6249999f36e35785edb3c5~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-Wording-LauraVitrac-2",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 746441,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-rollup-lauravitrac.png",
+      "nom": "caviaraquitaine-rollup-lauravitrac",
+      "origine": "https://static.wixstatic.com/media/9983b5_74af584f9ea44ed1b15b238fcb3e3860~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-RollUp-LauraVitrac",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2089518,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-wording-2.png",
+      "nom": "caviaraquitaine-reseauxsociaux-wording-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_30619491cabc4b91a3a1e6cc28c37ef5~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-Wording-LauraVitrac-1",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1348416,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-feed.png",
+      "nom": "caviaraquitaine-reseauxsociaux-feed",
+      "origine": "https://static.wixstatic.com/media/9983b5_059433a9a75a4bc49d8e58ea07db223c~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-Feed-LauraVitrac",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1764123,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-4.png",
+      "nom": "caviaraquitaine-reseauxsociaux-4",
+      "origine": "https://static.wixstatic.com/media/9983b5_d5f0d9f3c70e42839ae1a392cb415f04~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/ny-art-museum-bridge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CaviarAquitaine-ReseauxSociaux-LauraVitrac-3",
+        "legende": "",
+        "titre": "",
+        "section": "YouTube",
+        "page": "CAVIAR D'AQUITAINE",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1759147,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-photos-2.png",
+      "nom": "chateaujeanvoisin-lauravitrac-photos-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_8295f73bf62e4779a168003f7ed2bc5d~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Photos-2",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1286237,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "instagram.png",
+      "nom": "instagram",
+      "origine": "https://static.wixstatic.com/media/9983b5_11e9d751903147c09301dc95a02672d1~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2705506,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-citation.png",
+      "nom": "chateaujeanvoisin-lauravitrac-citation",
+      "origine": "https://static.wixstatic.com/media/9983b5_c72c9ddc62c8458bb3ed76c3d42e132a~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Citation.",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1255379,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-photos-1.png",
+      "nom": "chateaujeanvoisin-lauravitrac-photos-1",
+      "origine": "https://static.wixstatic.com/media/9983b5_9273eec3432547189df2e58a2936c764~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Photos-1",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1580136,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-evenement.png",
+      "nom": "chateaujeanvoisin-lauravitrac-evenement",
+      "origine": "https://static.wixstatic.com/media/9983b5_ba5a34c971614d13930aa4b4123c9ad8~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Evenement",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2071195,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac.png",
+      "nom": "chateaujeanvoisin-lauravitrac",
+      "origine": "https://static.wixstatic.com/media/9983b5_c5139df601bc4608b9203fa83d24b7f0~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Newsletter-1",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1089542,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-vignettes.png",
+      "nom": "chateaujeanvoisin-lauravitrac-vignettes",
+      "origine": "https://static.wixstatic.com/media/9983b5_b5395af84e8d45d48ca72e605090218b~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Vignettes-Stories.",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 364158,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-2.png",
+      "nom": "chateaujeanvoisin-lauravitrac-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_e7d8375723f146a7bef70708355cfd0f~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Newsletter-2",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 721946,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-photos-3.png",
+      "nom": "chateaujeanvoisin-lauravitrac-photos-3",
+      "origine": "https://static.wixstatic.com/media/9983b5_7e57fc973b5f40cc8069662cc19688f3~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/downtown-commercial-residential-center",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "ChateauJeanVoisin-LauraVitrac-Photos-3",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "CHÂTEAU JEAN VOISIN",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2652062,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cheopstechnology-news.jpg",
+      "nom": "cheopstechnology-news",
+      "origine": "https://static.wixstatic.com/media/9983b5_5758a54f193d4756b135c9e661001748~mv2.jpg",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/residential-green-building",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CheopsTechnology-News",
+        "legende": "",
+        "titre": "",
+        "section": "Localisation",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 124735,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "cheopstechnology-news-1.jpg",
+      "nom": "cheopstechnology-news-1",
+      "origine": "https://static.wixstatic.com/media/9983b5_e48f2202f1434d41a06a9514e19fe584~mv2.jpg",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/residential-green-building",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CheopsTechnology-News-1",
+        "legende": "",
+        "titre": "",
+        "section": "Localisation",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 147956,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "cheopstechnology-news-2.jpg",
+      "nom": "cheopstechnology-news-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_ecf235e61b564aefaf891fb8b36367b0~mv2.jpg",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/residential-green-building",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CheopsTechnology-News-2",
+        "legende": "",
+        "titre": "",
+        "section": "Localisation",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 127545,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-seancephoto.png",
+      "nom": "mytraiteur-lauravitrac-seancephoto",
+      "origine": "https://static.wixstatic.com/media/9983b5_49775ea3bbd74de391584952d99b22e2~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-SeancePhoto",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2529647,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-lappartement.png",
+      "nom": "mytraiteur-lauravitrac-lappartement",
+      "origine": "https://static.wixstatic.com/media/9983b5_2fc6298a045a40d3aaf46330812aad96~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-Lappartement",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2373163,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-sauvagepoesie-1.png",
+      "nom": "mytraiteur-lauravitrac-sauvagepoesie-1",
+      "origine": "https://static.wixstatic.com/media/9983b5_b168968073aa456db000bbe48684f5c7~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-SauvagePoesie-1",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2093935,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-onepoint.png",
+      "nom": "mytraiteur-lauravitrac-onepoint",
+      "origine": "https://static.wixstatic.com/media/9983b5_eb6d547607a445f49e7c957d6770a1fc~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-OnePoint",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2067228,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-jeanvoisin-1.png",
+      "nom": "mytraiteur-lauravitrac-jeanvoisin-1",
+      "origine": "https://static.wixstatic.com/media/9983b5_996c086bd9094fc6b49c6711344854db~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-JeanVoisin-1",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2169481,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-bourriche.png",
+      "nom": "mytraiteur-lauravitrac-bourriche",
+      "origine": "https://static.wixstatic.com/media/9983b5_760ecee9d5ec42f89b8c0ee44942f378~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-Bourriche",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2800911,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-jeanvoisin-2.png",
+      "nom": "mytraiteur-lauravitrac-jeanvoisin-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_6e77dd288f1142d4b330d8f242d1f2c9~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-JeanVoisin-2",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2492953,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-sauvagepoesie-2.png",
+      "nom": "mytraiteur-lauravitrac-sauvagepoesie-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_1730078d13144572bd25d5de1c952d40~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/my-portfolio/my-traiteur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "MyTraiteur-LauraVitrac-SauvagePoesie-2",
+        "legende": "",
+        "titre": "",
+        "section": "Site Officiel",
+        "page": "MYTRAITEUR - Bordeaux",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1130023,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cheopstechnology-lauravitrac.png",
+      "nom": "cheopstechnology-lauravitrac",
+      "origine": "https://static.wixstatic.com/media/9983b5_2dd197ec699742638a44b487c3c7f479~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/cheops-technology",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CheopsTechnology-LauraVitrac-Evenementiel",
+        "legende": "",
+        "titre": "",
+        "section": "Poste",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1898324,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cheopstechnology-lauravitrac-2.png",
+      "nom": "cheopstechnology-lauravitrac-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_f1da80333116406f8a79fd49c451017e~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/cheops-technology",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CheopsTechnology-LauraVitrac-Evenementiel)2",
+        "legende": "",
+        "titre": "",
+        "section": "Poste",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2009004,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cheopstechnology-lauravitrac-3.png",
+      "nom": "cheopstechnology-lauravitrac-3",
+      "origine": "https://static.wixstatic.com/media/9983b5_e2ad9f5a9a1b4f0a961145aeb9a3e191~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/cheops-technology",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "CheopsTechnology-LauraVitrac-Evenementiel-3",
+        "legende": "",
+        "titre": "",
+        "section": "Poste",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2418124,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "poste.png",
+      "nom": "poste",
+      "origine": "https://static.wixstatic.com/media/9983b5_7d011cfda2d54e2d913367b9bc445935~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/cheops-technology",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Poste",
+        "page": "CHEOPS TECHNOLOGY",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1700144,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "bayernautomobiles-lauravitrac.png",
+      "nom": "bayernautomobiles-lauravitrac",
+      "origine": "https://static.wixstatic.com/media/9983b5_37d61959eda34698a302299f3d2dc4f6~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/bmw-mini-bayern-automobiles",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "BayernAutomobiles-LauraVitrac-Evenementiel",
+        "legende": "",
+        "titre": "",
+        "section": "Localisations",
+        "page": "BMW / MINI BAYERN AUTOMOBILES",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2075343,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "bayernautomobiles-lauravitrac-2.png",
+      "nom": "bayernautomobiles-lauravitrac-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_a18ac56eaf244a6bbfd4cf2a3fd1d823~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/expe%CC%81riences-professionnelles/bmw-mini-bayern-automobiles",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "BayernAutomobiles-LauraVitrac-Evenementiel-1",
+        "legende": "",
+        "titre": "",
+        "section": "Localisations",
+        "page": "BMW / MINI BAYERN AUTOMOBILES",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2263884,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "lesauroresnocturnes-10.png",
+      "nom": "lesauroresnocturnes-10",
+      "origine": "https://static.wixstatic.com/media/9983b5_58e02173555147549aef854a586b67bf~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-10",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 625225,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-7.png",
+      "nom": "lesauroresnocturnes-7",
+      "origine": "https://static.wixstatic.com/media/9983b5_5d6e2c75fbbb4bafb3d79a27605486bc~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-7",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 432964,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-6.png",
+      "nom": "lesauroresnocturnes-6",
+      "origine": "https://static.wixstatic.com/media/9983b5_88d163c941dc4af395ebd62b48a2cbc3~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-6",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 584687,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-9.png",
+      "nom": "lesauroresnocturnes-9",
+      "origine": "https://static.wixstatic.com/media/9983b5_8936144ca0844282bd17d10a4d205b71~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-9",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1620541,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-8.png",
+      "nom": "lesauroresnocturnes-8",
+      "origine": "https://static.wixstatic.com/media/9983b5_f08ed30d08c845d0a086a4aeef6b29aa~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-8",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 2421323,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-2.png",
+      "nom": "lesauroresnocturnes-2",
+      "origine": "https://static.wixstatic.com/media/9983b5_4f85181473b44abcadd3335ab498ecfc~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-2",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1089019,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-3.png",
+      "nom": "lesauroresnocturnes-3",
+      "origine": "https://static.wixstatic.com/media/9983b5_69776b829f004acea2765a8a4a01f3eb~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-3",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1158894,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "lesauroresnocturnes-5.png",
+      "nom": "lesauroresnocturnes-5",
+      "origine": "https://static.wixstatic.com/media/9983b5_a26e6f7363524cf28afffe872d0b0eb1~mv2.png",
+      "page": "https://www.lauravitrac.fr/portfolio-collections/e%CC%81criture/les-aurores-nocturnes",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "LesAuroresNocturnes-5",
+        "legende": "",
+        "titre": "",
+        "section": "Instagram",
+        "page": "Les Aurores Nocturnes",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1414,
+      "poids": 1068556,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://static.wixstatic.com/media/57e6591e-a17d-4635-b3b7-d9f0462bf9b7",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/6bf8da75-5aa7-47f6-89f7-bf519e0f4275",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/317c5811-e164-4325-8541-d771ba1f3c97",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/140e7e28-a8be-4665-b1fb-87e390724b08",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/26e49693-cb2f-4a95-a02b-a5449270d15f",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ad834750-30db-46bf-8cde-0b7b50a4e467",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/67109b9b-393b-4187-ada0-78eff363defd",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ac9e31f4-d463-45c6-89b5-ef4ef4449b5b",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/ccdac399-12e0-45cd-b234-9a4c1e69ca2e",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/1af64476-0293-4f87-856d-8972816793cf",
+      "raison": "echec : HTTP 403"
+    },
+    {
+      "url": "https://app.usercentrics.eu/session/1px.png?settingsId=I7mwEH7lK1BXNg",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fhome&cb=1797445530216",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fcontact&cb=1797445533693",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fhome&cb=1797445530250",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fcontact&cb=1797445533717",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fprojects&cb=1797445537183",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fstudio&cb=1797445541163",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fprivacy-policy&cb=1797445545468",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fprivacy-policy&cb=1797445545489",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio&cb=1797445549087",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fprojects&cb=1797445537204",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fstudio&cb=1797445541138",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio&cb=1797445549110",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur&cb=1797445553213",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur&cb=1797445553238",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fexpe%25CC%2581riences-professionnelles&cb=1797445557339",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fexpe%25CC%2581riences-professionnelles&cb=1797445557361",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fe%25CC%2581criture&cb=1797445561480",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fe%25CC%2581criture&cb=1797445561459",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fny-art-museum-bridge&cb=1797445567055",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fny-art-museum-bridge&cb=1797445567080",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fdowntown-commercial-residential-center&cb=1797445572234",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fdowntown-commercial-residential-center&cb=1797445572259",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fresidential-green-building&cb=1797445577285",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fmy-traiteur&cb=1797445582513",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fmy-traiteur&cb=1797445582536",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fresidential-green-building&cb=1797445577307",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fynov&cb=1797445587441",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fcbs-consulting-bernard-sabbah&cb=1797445592353",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fcbs-consulting-bernard-sabbah&cb=1797445592376",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Funiversite%25CC%2581-bordeaux-montaigne-isic&cb=1797445597404",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Funiversite%25CC%2581-bordeaux-montaigne-isic&cb=1797445597425",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Fiseg-e%25CC%2581cole-de-marketing-communication-digital-inside&cb=1797445602461",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Fiseg-e%25CC%2581cole-de-marketing-communication-digital-inside&cb=1797445602481",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Feuridis-business-school-e%25CC%2581cole-de-commerce-btob-et-digital-business&cb=1797445606540",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Feuridis-business-school-e%25CC%2581cole-de-commerce-btob-et-digital-business&cb=1797445606562",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fmy-portfolio%2Fynov&cb=1797445587465",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Fdiderot-education-e%25CC%2581coles-egpn-ednh&cb=1797445611958",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fexpe%25CC%2581riences-professionnelles%2Fcheops-technology&cb=1797445616940",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fintervenante-en-enseignement-supe%25CC%2581rieur%2Fdiderot-education-e%25CC%2581coles-egpn-ednh&cb=1797445611979",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fexpe%25CC%2581riences-professionnelles%2Fcheops-technology&cb=1797445616961",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fexpe%25CC%2581riences-professionnelles%2Fbmw-mini-bayern-automobiles&cb=1797445622109",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fexpe%25CC%2581riences-professionnelles%2Fbmw-mini-bayern-automobiles&cb=1797445622129",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=24&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fe%25CC%2581criture%2Fles-aurores-nocturnes&cb=1797445627324",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://uct.service.usercentrics.eu/uct?sid=I7mwEH7lK1BXNg&t=1&abv=&r=https%3A%2F%2Fwww.lauravitrac.fr%2Fportfolio-collections%2Fe%25CC%2581criture%2Fles-aurores-nocturnes&cb=1797445627344",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/9983b5_74ac7676247d4d13959a9ac0ad3006ec~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/9983b5_a26e6f7363524cf28afffe872d0b0eb1~mv2.png en 2000x1414"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/9983b5_3d4fc0c0b89a4ddfa6bec036aa17ce4b~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/9983b5_69776b829f004acea2765a8a4a01f3eb~mv2.png en 2000x1414"
+    }
+  ]
+}

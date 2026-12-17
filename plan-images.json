@@ -1,0 +1,979 @@
+[
+ {
+  "source": "recu/chateaujeanvoisin-lauravitrac-photos-2-c3.jpg",
+  "nom": "tirage-thermometre",
+  "role": "galerie",
+  "ratio": "544:739",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Thermomètre de cuve dans le chai, en noir et blanc"
+ },
+ {
+  "source": "recu/chateaujeanvoisin-lauravitrac-photos-2-c2.jpg",
+  "nom": "tirage-cuve-2021",
+  "role": "galerie",
+  "ratio": "553:739",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Cuve inox marquée à la craie « 2021 », reflets du chai"
+ },
+ {
+  "source": "recu/chateaujeanvoisin-lauravitrac-photos-2-c1.jpg",
+  "nom": "tirage-robinet",
+  "role": "galerie",
+  "ratio": "553:739",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Main sur la porte d'une cuve, ombre portée sur le mur"
+ },
+ {
+  "source": "recu/chateaujeanvoisin-lauravitrac-photos-1-c1.jpg",
+  "nom": "tirage-pelle",
+  "role": "galerie",
+  "ratio": "1164:874",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Pelle et échelle posées devant les cuves du chai"
+ },
+ {
+  "source": "recu/chateaujeanvoisin-lauravitrac-photos-1-c2.jpg",
+  "nom": "tirage-vignes",
+  "role": "galerie",
+  "ratio": "655:873",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Rangs de vigne sous un ciel d'orage"
+ },
+ {
+  "source": "recu/chateaujeanvoisin-lauravitrac-photos-3-c1.jpg",
+  "nom": "tirage-bouteille",
+  "role": "galerie",
+  "ratio": "544:912",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Bouteille posée dans les herbes hautes d'une vigne"
+ },
+ {
+  "source": "recu/caviaraquitaine-reseauxsociaux-3-c3.jpg",
+  "nom": "tirage-caviar",
+  "role": "galerie",
+  "ratio": "472:466",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Deux boîtes de caviar ouvertes, tenues à pleines mains"
+ },
+ {
+  "source": "recu/caviaraquitaine-reseauxsociaux-3-c5.jpg",
+  "nom": "tirage-bassins",
+  "role": "galerie",
+  "ratio": "481:496",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Un enfant de dos devant les bassins d'une pisciculture"
+ },
+ {
+  "source": "recu/caviaraquitaine-reseauxsociaux-3-c6.jpg",
+  "nom": "tirage-esturgeon",
+  "role": "galerie",
+  "ratio": "473:496",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Un esturgeon tenu à bout de bras contre le ciel"
+ },
+ {
+  "source": "recu/mytraiteur-lauravitrac-bourriche-c1.jpg",
+  "nom": "tirage-bourriche",
+  "role": "galerie",
+  "ratio": "1398:934",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Plateau-repas MyTraiteur présenté dans une bourriche"
+ },
+ {
+  "source": "recu/mytraiteur-lauravitrac-lappartement-c2.jpg",
+  "nom": "tirage-cocktail",
+  "role": "galerie",
+  "ratio": "776:925",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Buffet de cocktail, bouteilles et verres alignés"
+ },
+ {
+  "source": "recu/mytraiteur-lauravitrac-onepoint-c2.jpg",
+  "nom": "tirage-onepoint",
+  "role": "galerie",
+  "ratio": "503:799",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Plateau de viennoiseries d'un petit-déjeuner d'entreprise"
+ },
+ {
+  "source": "recu/bayernautomobiles-lauravitrac-c2.jpg",
+  "nom": "tirage-mini",
+  "role": "galerie",
+  "ratio": "771:508",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Lancement d'une BMW devant les invités d'une soirée"
+ },
+ {
+  "source": "recu/bayernautomobiles-lauravitrac-2-c1.jpg",
+  "nom": "tirage-bmw-chateau",
+  "role": "galerie",
+  "ratio": "659:526",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Une BMW garée devant la façade d'un château"
+ },
+ {
+  "source": "recu/cheopstechnology-lauravitrac-3-c2.jpg",
+  "nom": "tirage-cheops",
+  "role": "galerie",
+  "ratio": "598:430",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Atelier de travail autour d'une grande table, écrans au mur"
+ },
+ {
+  "source": "recu/lesauroresnocturnes-9-c2.jpg",
+  "nom": "tirage-nuit",
+  "role": "galerie",
+  "ratio": "803:803",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Reflets de lune sur le fleuve, la nuit"
+ },
+ {
+  "source": "recu/lesauroresnocturnes-9-c1.jpg",
+  "nom": "tirage-ville",
+  "role": "galerie",
+  "ratio": "817:817",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Bâtiments illuminés au bord de l'eau, la nuit"
+ },
+ {
+  "source": "recu/lesauroresnocturnes-8-c1.jpg",
+  "nom": "tirage-coeur",
+  "role": "galerie",
+  "ratio": "809:806",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Un cœur de papier sur le bitume, deux baskets blanches"
+ },
+ {
+  "source": "recu/portrait-laura-robe.jpg",
+  "nom": "portrait-laura-robe",
+  "role": "galerie",
+  "ratio": "450:670",
+  "largeurs": [
+   480,
+   800
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Laura Vitrac en robe sombre, dans un halo de lumière"
+ },
+ {
+  "source": "recu/portrait-laura.jpg",
+  "nom": "portrait-laura",
+  "role": "portrait",
+  "ratio": "6:5",
+  "largeurs": [
+   480,
+   840
+  ],
+  "mobile": false,
+  "cadrage": [
+   55,
+   45
+  ],
+  "beaute": 4,
+  "alt": "Portrait de Laura Vitrac en noir et blanc, sourire en coin"
+ },
+ {
+  "source": "recu/planches/bayernautomobiles-lauravitrac-2.jpg",
+  "nom": "planches/bayernautomobiles-lauravitrac-2",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : événements de Bayern Automobiles"
+ },
+ {
+  "source": "recu/planches/bayernautomobiles-lauravitrac.jpg",
+  "nom": "planches/bayernautomobiles-lauravitrac",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : lancements et soirées de Bayern Automobiles"
+ },
+ {
+  "source": "recu/planches/caviaraquitaine-reseauxsociaux-2.jpg",
+  "nom": "planches/caviaraquitaine-reseauxsociaux-2",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : citations pour les réseaux sociaux de Caviar d'Aquitaine"
+ },
+ {
+  "source": "recu/planches/caviaraquitaine-reseauxsociaux-feed.jpg",
+  "nom": "planches/caviaraquitaine-reseauxsociaux-feed",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : le fil Instagram de Caviar d'Aquitaine"
+ },
+ {
+  "source": "recu/planches/caviaraquitaine-reseauxsociaux-wording.jpg",
+  "nom": "planches/caviaraquitaine-reseauxsociaux-wording",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : textes de la série sur l'enfance, Caviar d'Aquitaine"
+ },
+ {
+  "source": "recu/planches/caviaraquitaine-reseauxsociaux.jpg",
+  "nom": "planches/caviaraquitaine-reseauxsociaux",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : posts réseaux sociaux de Caviar d'Aquitaine"
+ },
+ {
+  "source": "recu/planches/caviaraquitaine-rollup-lauravitrac.jpg",
+  "nom": "planches/caviaraquitaine-rollup-lauravitrac",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : le kakémono de Caviar d'Aquitaine"
+ },
+ {
+  "source": "recu/planches/chateaujeanvoisin-lauravitrac-2.jpg",
+  "nom": "planches/chateaujeanvoisin-lauravitrac-2",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : extraits de la newsletter de Château Jean Voisin"
+ },
+ {
+  "source": "recu/planches/chateaujeanvoisin-lauravitrac-citation.jpg",
+  "nom": "planches/chateaujeanvoisin-lauravitrac-citation",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : posts citations de Château Jean Voisin"
+ },
+ {
+  "source": "recu/planches/chateaujeanvoisin-lauravitrac-evenement.jpg",
+  "nom": "planches/chateaujeanvoisin-lauravitrac-evenement",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : posts événement de Château Jean Voisin"
+ },
+ {
+  "source": "recu/planches/chateaujeanvoisin-lauravitrac-vignettes.jpg",
+  "nom": "planches/chateaujeanvoisin-lauravitrac-vignettes",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : vignettes des stories à la une de Château Jean Voisin"
+ },
+ {
+  "source": "recu/planches/chateaujeanvoisin-lauravitrac.jpg",
+  "nom": "planches/chateaujeanvoisin-lauravitrac",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : newsletter mensuelle de Château Jean Voisin"
+ },
+ {
+  "source": "recu/planches/cheopstechnology-lauravitrac-2.jpg",
+  "nom": "planches/cheopstechnology-lauravitrac-2",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : événements et salons de Cheops Technology"
+ },
+ {
+  "source": "recu/planches/cheopstechnology-lauravitrac.jpg",
+  "nom": "planches/cheopstechnology-lauravitrac",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : événementiel chez Cheops Technology"
+ },
+ {
+  "source": "recu/planches/cheopstechnology-news-1.jpg",
+  "nom": "planches/cheopstechnology-news-1",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : newsletter de Cheops Technology, deuxième extrait"
+ },
+ {
+  "source": "recu/planches/cheopstechnology-news-2.jpg",
+  "nom": "planches/cheopstechnology-news-2",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : brève de l'expert, newsletter de Cheops Technology"
+ },
+ {
+  "source": "recu/planches/cheopstechnology-news.jpg",
+  "nom": "planches/cheopstechnology-news",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : newsletter de Cheops Technology"
+ },
+ {
+  "source": "recu/planches/lesauroresnocturnes-10.jpg",
+  "nom": "planches/lesauroresnocturnes-10",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : extrait des Aurores Nocturnes sur une photo de ciel"
+ },
+ {
+  "source": "recu/planches/lesauroresnocturnes-2.jpg",
+  "nom": "planches/lesauroresnocturnes-2",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : citation des Aurores Nocturnes"
+ },
+ {
+  "source": "recu/planches/lesauroresnocturnes-6.jpg",
+  "nom": "planches/lesauroresnocturnes-6",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : citation des Aurores Nocturnes, « Il y a dans votre regard »"
+ },
+ {
+  "source": "recu/planches/lesauroresnocturnes-7.jpg",
+  "nom": "planches/lesauroresnocturnes-7",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : citation des Aurores Nocturnes"
+ },
+ {
+  "source": "recu/planches/mytraiteur-lauravitrac-bourriche.jpg",
+  "nom": "planches/mytraiteur-lauravitrac-bourriche",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : plateaux-repas en bourriche"
+ },
+ {
+  "source": "recu/planches/mytraiteur-lauravitrac-jeanvoisin-1.jpg",
+  "nom": "planches/mytraiteur-lauravitrac-jeanvoisin-1",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : plateaux-repas MyTraiteur pour Château Jean Voisin"
+ },
+ {
+  "source": "recu/planches/mytraiteur-lauravitrac-lappartement.jpg",
+  "nom": "planches/mytraiteur-lauravitrac-lappartement",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : cocktail MyTraiteur à L'Appartement"
+ },
+ {
+  "source": "recu/planches/mytraiteur-lauravitrac-onepoint.jpg",
+  "nom": "planches/mytraiteur-lauravitrac-onepoint",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : petit-déjeuner MyTraiteur chez OnePoint"
+ },
+ {
+  "source": "recu/planches/mytraiteur-lauravitrac-sauvagepoesie-1.jpg",
+  "nom": "planches/mytraiteur-lauravitrac-sauvagepoesie-1",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : inauguration de la boutique Sauvage Poésie"
+ },
+ {
+  "source": "recu/planches/mytraiteur-lauravitrac-seancephoto.jpg",
+  "nom": "planches/mytraiteur-lauravitrac-seancephoto",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : séance photographique de la carte MyTraiteur"
+ },
+ {
+  "source": "recu/planches/poste.jpg",
+  "nom": "planches/poste",
+  "role": "vignette",
+  "ratio": "2000:1414",
+  "largeurs": [
+   480,
+   1280,
+   2000
+  ],
+  "mobile": false,
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Planche : stratégie digitale de Cheops Technology"
+ },
+ {
+  "source": "recu/logos/bmw-mini-bayern-automobiles.png",
+  "nom": "logos/bmw-mini-bayern-automobiles",
+  "role": "logo-client",
+  "alt": "Logo bmw mini bayern automobiles"
+ },
+ {
+  "source": "recu/logos/c-b-s-consulting.png",
+  "nom": "logos/c-b-s-consulting",
+  "role": "logo-client",
+  "alt": "Logo c b s consulting"
+ },
+ {
+  "source": "recu/logos/caviar-aquitaine.png",
+  "nom": "logos/caviar-aquitaine",
+  "role": "logo-client",
+  "alt": "Logo caviar aquitaine"
+ },
+ {
+  "source": "recu/logos/chateau-jean-voisin.png",
+  "nom": "logos/chateau-jean-voisin",
+  "role": "logo-client",
+  "alt": "Logo chateau jean voisin"
+ },
+ {
+  "source": "recu/logos/cheops-technology.png",
+  "nom": "logos/cheops-technology",
+  "role": "logo-client",
+  "alt": "Logo cheops technology"
+ },
+ {
+  "source": "recu/logos/diderot-education-ecoles-egpn.png",
+  "nom": "logos/diderot-education-ecoles-egpn",
+  "role": "logo-client",
+  "alt": "Logo diderot education ecoles egpn"
+ },
+ {
+  "source": "recu/logos/euridis-business-school-ecole.png",
+  "nom": "logos/euridis-business-school-ecole",
+  "role": "logo-client",
+  "alt": "Logo euridis business school ecole"
+ },
+ {
+  "source": "recu/logos/iseg-ecole-marketing-communication.png",
+  "nom": "logos/iseg-ecole-marketing-communication",
+  "role": "logo-client",
+  "alt": "Logo iseg ecole marketing communication"
+ },
+ {
+  "source": "recu/logos/mytraiteur-bordeaux.png",
+  "nom": "logos/mytraiteur-bordeaux",
+  "role": "logo-client",
+  "alt": "Logo mytraiteur bordeaux"
+ },
+ {
+  "source": "recu/logos/universite-bordeaux-montaigne-isic.png",
+  "nom": "logos/universite-bordeaux-montaigne-isic",
+  "role": "logo-client",
+  "alt": "Logo universite bordeaux montaigne isic"
+ },
+ {
+  "source": "recu/logos/ynov.png",
+  "nom": "logos/ynov",
+  "role": "logo-client",
+  "alt": "Logo ynov"
+ },
+ {
+  "source": "recu/grok/chambre-noire.jpg",
+  "nom": "grok/chambre-noire",
+  "role": "section-fond",
+  "page": "accueil",
+  "emplacement": "Fond de l'appel final (bas de l'accueil)",
+  "priorite": "Conseillée",
+  "ratio": "16:9",
+  "mobile": false,
+  "scene": "an empty darkroom counter of matte black slate seen at a low angle, one red safelight glowing softly near the top edge, faint red reflections on the slate, deep soft shadows, nothing on the counter",
+  "alt": "Plan de travail noir sous la lumière rouge d'une chambre noire",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/atelier-bureau.jpg",
+  "nom": "grok/atelier-bureau",
+  "role": "ouverture",
+  "page": "contact",
+  "emplacement": "Ouverture de la page Contact",
+  "priorite": "Indispensable",
+  "ratio": "16:9",
+  "mobile": "4:3",
+  "scene": "a writing desk seen from directly above, covered with warm white paper, a fountain pen, a few blank photographic prints lying face down, a small magnifying loupe and a cup of black coffee, soft daylight from the left, black and white photograph",
+  "alt": "Bureau vu de haut : stylo plume, tirages retournés, loupe et café",
+  "beaute": 4,
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/grok/micro-pupitre.jpg",
+  "nom": "grok/micro-pupitre",
+  "role": "ouverture",
+  "page": "enseignement",
+  "emplacement": "Ouverture de la page Enseignement",
+  "priorite": "Indispensable",
+  "ratio": "4:5",
+  "mobile": false,
+  "scene": "a vintage silver microphone on a stand in front of a plain wooden lectern, the room behind completely dark and out of focus, soft side light, black and white photograph",
+  "alt": "Micro ancien devant un pupitre de bois, en noir et blanc",
+  "beaute": 4,
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/grok/bac-revelateur.jpg",
+  "nom": "grok/bac-revelateur",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Page introuvable",
+  "priorite": "Conseillée",
+  "ratio": "16:9",
+  "mobile": "4:3",
+  "scene": "a photographic developing tray filled with liquid under a red darkroom safelight, a blank white sheet of photo paper submerged, gentle ripples on the liquid, nothing printed on the paper",
+  "alt": "Bac de révélateur sous la lumière rouge, feuille encore blanche",
+  "beaute": 4,
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/logo-laura.png",
+  "nom": "logo-laura",
+  "role": "logo",
+  "alt": "Laura Vitrac, communication et marketing"
+ },
+ {
+  "source": "recu/logo-laura-clair.png",
+  "nom": "logo-laura-clair",
+  "role": "logo",
+  "alt": "Laura Vitrac, communication et marketing"
+ }
+]

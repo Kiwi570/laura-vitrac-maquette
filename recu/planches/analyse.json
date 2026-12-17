@@ -1,0 +1,1761 @@
+{
+  "dossier": "/home/claude/projet/laura-vitrac-maquette/recu/planches",
+  "date": "2026-12-16T18:55:15.276Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "bayernautomobiles-lauravitrac-2.jpg",
+      "nom": "bayernautomobiles-lauravitrac-2",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 345430,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 8.7,
+        "l": 78.1,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        58
+      ],
+      "cadrage_css": "51% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 38.7,
+        "bruit": 0.6,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c1d153333393117",
+      "drapeaux": []
+    },
+    {
+      "fichier": "bayernautomobiles-lauravitrac.jpg",
+      "nom": "bayernautomobiles-lauravitrac",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 355511,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 8.7,
+        "l": 81.3,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        63
+      ],
+      "cadrage_css": "47% 63%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 47.4,
+        "bruit": 0.54,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c5d5b5b77573535",
+      "drapeaux": []
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-2.jpg",
+      "nom": "caviaraquitaine-reseauxsociaux-2",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 256122,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 13,
+        "l": 75,
+        "h": 73.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        26
+      ],
+      "cadrage_css": "49% 26%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 80.6,
+        "bruit": 0.36,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "093b3236376b694d",
+      "drapeaux": []
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-feed.jpg",
+      "nom": "caviaraquitaine-reseauxsociaux-feed",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 368607,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 13,
+        "l": 68.8,
+        "h": 73.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        53
+      ],
+      "cadrage_css": "51% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 57.8,
+        "bruit": 0.89,
+        "compression": 1.12,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "060e656d495d4d65",
+      "drapeaux": []
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux-wording.jpg",
+      "nom": "caviaraquitaine-reseauxsociaux-wording",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 354655,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 8.7,
+        "l": 81.3,
+        "h": 78.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        51
+      ],
+      "cadrage_css": "47% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 116.3,
+        "bruit": 0.5,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "2b2b377763777733",
+      "drapeaux": []
+    },
+    {
+      "fichier": "caviaraquitaine-reseauxsociaux.jpg",
+      "nom": "caviaraquitaine-reseauxsociaux",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 455150,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 13,
+        "l": 87.5,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 67.7,
+        "bruit": 1.1,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "060e59556d6d2500",
+      "drapeaux": []
+    },
+    {
+      "fichier": "caviaraquitaine-rollup-lauravitrac.jpg",
+      "nom": "caviaraquitaine-rollup-lauravitrac",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 280433,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 0,
+        "l": 75,
+        "h": 91.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        45
+      ],
+      "cadrage_css": "52% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 42.7,
+        "bruit": 0.67,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "8e8e8e8e9e8bb1f0",
+      "drapeaux": []
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-2.jpg",
+      "nom": "chateaujeanvoisin-lauravitrac-2",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 218905,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 30.4,
+        "l": 37.5,
+        "h": 47.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        65
+      ],
+      "cadrage_css": "52% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 69.7,
+        "bruit": 0.56,
+        "compression": 1.06,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "06068e8e9686960e",
+      "drapeaux": []
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-citation.jpg",
+      "nom": "chateaujeanvoisin-lauravitrac-citation",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 294508,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 30.4,
+        "l": 75,
+        "h": 56.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        52
+      ],
+      "cadrage_css": "37% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 60,
+        "bruit": 0.77,
+        "compression": 0.88,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "170e333b5b3b3a39",
+      "drapeaux": []
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-evenement.jpg",
+      "nom": "chateaujeanvoisin-lauravitrac-evenement",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 448133,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 30.4,
+        "l": 87.5,
+        "h": 52.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        56
+      ],
+      "cadrage_css": "49% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 71.2,
+        "bruit": 0.86,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "160a0f695b4d4d00",
+      "drapeaux": []
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac-vignettes.jpg",
+      "nom": "chateaujeanvoisin-lauravitrac-vignettes",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 169915,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 39.1,
+        "l": 68.8,
+        "h": 39.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        65
+      ],
+      "cadrage_css": "40% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 60,
+        "bruit": 0.35,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "1e0e032f2c0f3300",
+      "drapeaux": [
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "chateaujeanvoisin-lauravitrac.jpg",
+      "nom": "chateaujeanvoisin-lauravitrac",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 341476,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 21.7,
+        "l": 53.1,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        44
+      ],
+      "cadrage_css": "44% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 74.6,
+        "bruit": 1.06,
+        "compression": 0.88,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "06161b1b1b231b1b",
+      "drapeaux": []
+    },
+    {
+      "fichier": "cheopstechnology-lauravitrac-2.jpg",
+      "nom": "cheopstechnology-lauravitrac-2",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 330947,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 8.7,
+        "l": 62.5,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        60
+      ],
+      "cadrage_css": "50% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 38.7,
+        "bruit": 0.76,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c130b2b232b0b33",
+      "drapeaux": []
+    },
+    {
+      "fichier": "cheopstechnology-lauravitrac.jpg",
+      "nom": "cheopstechnology-lauravitrac",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 404369,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 26.1,
+        "l": 46.9,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        31,
+        58
+      ],
+      "cadrage_css": "31% 58%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 92.5,
+        "bruit": 0.6,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c0c3b3b5b5b5b5a",
+      "drapeaux": []
+    },
+    {
+      "fichier": "cheopstechnology-news-1.jpg",
+      "nom": "cheopstechnology-news-1",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 147956,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 34.8,
+        "l": 43.8,
+        "h": 52.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        66
+      ],
+      "cadrage_css": "46% 66%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 68.5,
+        "bruit": 0.38,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "16869e1c1c9e9e18",
+      "drapeaux": [
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "cheopstechnology-news-2.jpg",
+      "nom": "cheopstechnology-news-2",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 127545,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 8.7,
+        "l": 50,
+        "h": 78.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        58
+      ],
+      "cadrage_css": "50% 58%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 70.5,
+        "bruit": 0.29,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "160696969696960c",
+      "drapeaux": []
+    },
+    {
+      "fichier": "cheopstechnology-news.jpg",
+      "nom": "cheopstechnology-news",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 124735,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 30.4,
+        "l": 37.5,
+        "h": 56.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        66
+      ],
+      "cadrage_css": "50% 66%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 63.4,
+        "bruit": 0.28,
+        "compression": 1.05,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "06164d0c96969696",
+      "drapeaux": []
+    },
+    {
+      "fichier": "lesauroresnocturnes-10.jpg",
+      "nom": "lesauroresnocturnes-10",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 141197,
+      "transparence": false,
+      "sujet": {
+        "x": 62.5,
+        "y": 34.8,
+        "l": 9.4,
+        "h": 47.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        56
+      ],
+      "cadrage_css": "68% 56%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 38,
+        "bruit": 0.4,
+        "compression": 1.15,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c0c969696968606",
+      "drapeaux": [
+        "calme gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "lesauroresnocturnes-2.jpg",
+      "nom": "lesauroresnocturnes-2",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 179664,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 8.7,
+        "l": 50,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 83,
+        "bruit": 0.49,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c0d0e8e0e0e0e02",
+      "drapeaux": [
+        "calme gauche/droite"
+      ]
+    },
+    {
+      "fichier": "lesauroresnocturnes-6.jpg",
+      "nom": "lesauroresnocturnes-6",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 166911,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 8.7,
+        "l": 50,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        54
+      ],
+      "cadrage_css": "51% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 73.2,
+        "bruit": 0.45,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c0c0e8e0f0e1603",
+      "drapeaux": [
+        "calme gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "lesauroresnocturnes-7.jpg",
+      "nom": "lesauroresnocturnes-7",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 147019,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 8.7,
+        "l": 50,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        52
+      ],
+      "cadrage_css": "51% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 59.8,
+        "bruit": 0.33,
+        "compression": 1.06,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c0c0e8e0f0e1602",
+      "drapeaux": [
+        "calme gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-bourriche.jpg",
+      "nom": "mytraiteur-lauravitrac-bourriche",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 493860,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 8.7,
+        "l": 56.3,
+        "h": 78.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        51
+      ],
+      "cadrage_css": "65% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 49.4,
+        "bruit": 1.61,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0e03030b1b133323",
+      "drapeaux": []
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-jeanvoisin-1.jpg",
+      "nom": "mytraiteur-lauravitrac-jeanvoisin-1",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 438453,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 21.7,
+        "l": 71.9,
+        "h": 69.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        65
+      ],
+      "cadrage_css": "49% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 59,
+        "bruit": 1.21,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "2b3b3b3b23272737",
+      "drapeaux": []
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-lappartement.jpg",
+      "nom": "mytraiteur-lauravitrac-lappartement",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 429674,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 8.7,
+        "l": 75,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        54
+      ],
+      "cadrage_css": "57% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 50.7,
+        "bruit": 1.24,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "272b331333333333",
+      "drapeaux": []
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-onepoint.jpg",
+      "nom": "mytraiteur-lauravitrac-onepoint",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 362616,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 8.7,
+        "l": 87.5,
+        "h": 73.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        58
+      ],
+      "cadrage_css": "52% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 48.7,
+        "bruit": 0.79,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "960e694d4d637349",
+      "drapeaux": []
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-sauvagepoesie-1.jpg",
+      "nom": "mytraiteur-lauravitrac-sauvagepoesie-1",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 383821,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 8.7,
+        "l": 75,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        55
+      ],
+      "cadrage_css": "48% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 53.8,
+        "bruit": 0.84,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0b37333575652721",
+      "drapeaux": []
+    },
+    {
+      "fichier": "mytraiteur-lauravitrac-seancephoto.jpg",
+      "nom": "mytraiteur-lauravitrac-seancephoto",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 468833,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 13,
+        "l": 87.5,
+        "h": 73.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        59
+      ],
+      "cadrage_css": "53% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 59.3,
+        "bruit": 1.2,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "230f515b5f594b49",
+      "drapeaux": []
+    },
+    {
+      "fichier": "poste.jpg",
+      "nom": "poste",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 312732,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 21.7,
+        "l": 81.3,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        55
+      ],
+      "cadrage_css": "40% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 67,
+        "bruit": 0.52,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "061e7f5b594d4d64",
+      "drapeaux": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+ "siteActuel": "www.lauravitrac.fr",
+ "pagesTypes": [
+  "/",
+  "/realisations",
+  "/enseignement",
+  "/a-propos",
+  "/contact"
+ ],
+ "effets": [
+  "tirages",
+  "pose-tirage",
+  "signature",
+  "ecriture",
+  "distribuer",
+  "entourer",
+  "compteurs",
+  "references",
+  "machine",
+  "lueur",
+  "bande",
+  "eventail",
+  "amphi",
+  "frise",
+  "nuit",
+  "relier"
+ ],
+ "lieuxReels": [
+  "Bordeaux",
+  "Paris",
+  "Saint-Émilion",
+  "Canéjan",
+  "Mérignac",
+  "La Teste-de-Buch",
+  "Nouvelle-Aquitaine",
+  "Porquerolles",
+  "Pauillac"
+ ],
+ "momentGestes": [
+  "[data-tirage=\"0\"] .carte-tirage-bouton",
+  "[data-suivant]",
+  "[data-tirage=\"1\"] .carte-tirage-bouton"
+ ]
+}

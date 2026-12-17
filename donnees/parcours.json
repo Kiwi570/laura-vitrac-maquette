@@ -1,0 +1,12 @@
+[
+  { "annees": "2007 – 2009", "nom": "C.B.S · Consulting Bernard Sabbah", "type": "Conseil", "lien": "cbs" },
+  { "annees": "2015 – 2017", "nom": "BMW · MINI Bayern Automobiles", "type": "Responsable marketing et qualité", "lien": "bayern-automobiles" },
+  { "annees": "2017 – 2019", "nom": "Cheops Technology", "type": "Responsable marketing groupe", "lien": "cheops-technology" },
+  { "annees": "2020 – 2022", "nom": "MyTraiteur Bordeaux", "type": "City manager", "lien": "mytraiteur" },
+  { "annees": "Depuis 2020", "nom": "Les Aurores Nocturnes", "type": "Écriture et photographie", "lien": "" },
+  { "annees": "Depuis 2021", "nom": "ISEG", "type": "Intervenante professionnelle", "lien": "" },
+  { "annees": "Depuis 2022", "nom": "Caviar d'Aquitaine", "type": "Accompagnement mensuel", "lien": "caviar-aquitaine" },
+  { "annees": "Depuis 2022", "nom": "Université Bordeaux Montaigne · ISIC", "type": "Chargée d'enseignement", "lien": "" },
+  { "annees": "2022 – 2023", "nom": "Château Jean Voisin", "type": "Newsletter et réseaux sociaux", "lien": "chateau-jean-voisin" },
+  { "annees": "2023", "nom": "YNOV", "type": "Accompagnement éditorial", "lien": "ynov" }
+]

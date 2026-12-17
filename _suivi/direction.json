@@ -1,0 +1,13 @@
+{
+  "client": "Laura Vitrac",
+  "nom": "Tirages",
+  "ambiance": "a writer and photographer's studio table: warm white paper, black and white photographic prints, black ink, a single red darkroom safelight",
+  "palette": "warm paper white #F1EFEA, silver grey #E4E1DA, darkroom black #161514, one safelight red #A3241C",
+  "lumiere": "soft daylight from the side, or the red glow of a darkroom safelight; black and white photography",
+  "matieres": "baryta photo paper, matte slate, linen, ink, brushed silver",
+  "saison": "timeless, no season visible",
+  "lieu": "an anonymous studio or darkroom, never an identifiable place",
+  "sujet": "objects of writing and photography",
+  "lieux_reels": ["Bordeaux", "Paris", "Saint-Émilion", "Canéjan", "Mérignac", "La Teste-de-Buch", "Nouvelle-Aquitaine", "Base sous-marine", "Château Pape Clément", "Porquerolles", "Pauillac", "Le Mans", "Ritz"],
+  "lieu_du_client": []
+}

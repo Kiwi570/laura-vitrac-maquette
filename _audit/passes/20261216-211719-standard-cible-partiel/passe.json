@@ -1,0 +1,19 @@
+{
+ "id": "20261216-211719-standard-cible-partiel",
+ "date": "2026-12-16T20:21:39.080Z",
+ "date_locale": "2026-12-16T21:21:39+01:00",
+ "niveau": "standard",
+ "pages": "/,/a-propos,/enseignement",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "fluidite",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 17,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

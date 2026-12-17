@@ -1,0 +1,92 @@
+[
+  {
+    "id": "caviar-aquitaine", "type": "conseil", "client": "Caviar d'Aquitaine", "logo": "logos/caviar-aquitaine",
+    "annees": "Depuis 2022", "lieu": "Nouvelle-Aquitaine (33)", "role": "Consultante en communication et marketing · accompagnement mensuel",
+    "resume": "Un collectif de quatre producteurs de caviar. Sa mission : valoriser leur savoir-faire, certifier l'origine 100 % Nouvelle-Aquitaine, enregistrer et protéger la marque collective, défendre l'IGP.",
+    "missions": [
+      "Stratégie de communication digitale : étude sémiotique et documentaire, stratégie de contenu, ligne éditoriale web, rédaction on line et off line, planning éditorial, charte graphique, indicateurs de performance",
+      "Réseaux sociaux et community management : Instagram, Facebook, X, LinkedIn et YouTube",
+      "Suivi du référencement naturel et payant, avec une agence partenaire",
+      "Fiche Google Business Profile et réponses aux avis",
+      "Nouveau site internet (en cours) : webdesign et intégration des contenus sous WordPress",
+      "Médias : reportages photographiques, visites de piscicultures, vidéos témoignages et portraits d'équipe"
+    ],
+    "tirages": ["tirage-caviar", "tirage-bassins", "tirage-esturgeon"],
+    "planches": ["planches/caviaraquitaine-reseauxsociaux", "planches/caviaraquitaine-reseauxsociaux-feed", "planches/caviaraquitaine-reseauxsociaux-2", "planches/caviaraquitaine-reseauxsociaux-wording", "planches/caviaraquitaine-rollup-lauravitrac"]
+  },
+  {
+    "id": "chateau-jean-voisin", "type": "conseil", "client": "Château Jean Voisin", "logo": "logos/chateau-jean-voisin",
+    "annees": "2022 – 2023", "lieu": "Saint-Émilion (33)", "role": "Communication digitale : newsletter et réseaux sociaux",
+    "resume": "Un domaine de Saint-Émilion Grand Cru. Une voix éditoriale mois après mois, et des images faites au chai et dans les vignes.",
+    "missions": [
+      "Newsletter mensuelle : chemin de fer, ligne éditoriale et rédaction des articles",
+      "Reportage photographique au chai et dans les vignes",
+      "Réseaux sociaux : stories à la une, Reels et community management",
+      "Tournage et réalisation de vidéos"
+    ],
+    "tirages": ["tirage-thermometre", "tirage-pelle", "tirage-cuve-2021", "tirage-vignes"],
+    "planches": ["planches/chateaujeanvoisin-lauravitrac", "planches/chateaujeanvoisin-lauravitrac-2", "planches/chateaujeanvoisin-lauravitrac-citation", "planches/chateaujeanvoisin-lauravitrac-evenement", "planches/chateaujeanvoisin-lauravitrac-vignettes"]
+  },
+  {
+    "id": "mytraiteur", "type": "conseil", "client": "MyTraiteur Bordeaux", "logo": "logos/mytraiteur-bordeaux",
+    "annees": "2020 – 2022", "lieu": "Bordeaux et sa région (33)", "role": "City manager de l'agence de Bordeaux",
+    "resume": "Un traiteur événementiel sur mesure. Développer l'agence bordelaise, de la prospection jusqu'aux soirées.",
+    "missions": [
+      "Développement du portefeuille clients et prospects de la ville de Bordeaux",
+      "Études de marché et benchmark",
+      "Sourcing et signature de nouveaux partenaires et fournisseurs",
+      "Recherche et développement d'une gamme de plateaux-repas présentés en bourriche d'huîtres",
+      "Gestion d'événements : lancements de produits, inaugurations"
+    ],
+    "tirages": ["tirage-bourriche", "tirage-cocktail", "tirage-onepoint"],
+    "planches": ["planches/mytraiteur-lauravitrac-bourriche", "planches/mytraiteur-lauravitrac-seancephoto", "planches/mytraiteur-lauravitrac-lappartement", "planches/mytraiteur-lauravitrac-sauvagepoesie-1", "planches/mytraiteur-lauravitrac-onepoint", "planches/mytraiteur-lauravitrac-jeanvoisin-1"]
+  },
+  {
+    "id": "cheops-newsletter", "type": "conseil", "client": "Cheops Technology", "logo": "logos/cheops-technology",
+    "annees": "2020 – 2021", "lieu": "Canéjan (33)", "role": "Création d'une newsletter mensuelle",
+    "resume": "Un spécialiste des infrastructures informatiques sécurisées et du cloud : 650 collaborateurs, 12 sites en France, 4 divisions.",
+    "missions": ["Chemin de fer de la newsletter", "Graphisme", "Rédactionnel"],
+    "tirages": [],
+    "planches": ["planches/cheopstechnology-news", "planches/cheopstechnology-news-1", "planches/cheopstechnology-news-2"]
+  },
+  {
+    "id": "ynov", "type": "conseil", "client": "YNOV", "logo": "logos/ynov",
+    "annees": "Août – décembre 2023", "lieu": "", "role": "Accompagnement éditorial · nouveau site internet",
+    "resume": "", "missions": [], "tirages": [], "planches": []
+  },
+  {
+    "id": "cbs", "type": "conseil", "client": "C.B.S · Consulting Bernard Sabbah", "logo": "logos/c-b-s-consulting",
+    "annees": "2007 – 2009", "lieu": "", "role": "Communication et marketing",
+    "resume": "", "missions": [], "tirages": [], "planches": []
+  },
+  {
+    "id": "cheops-technology", "type": "marketing", "client": "Cheops Technology", "logo": "logos/cheops-technology",
+    "annees": "2017 – 2019", "lieu": "Canéjan (33)", "role": "Responsable marketing groupe",
+    "resume": "Quatorze agences en France, des partenaires comme HPE, Dell EMC, NetApp, VMware ou Microsoft, et des comités de direction trimestriels.",
+    "missions": [
+      "Management d'une équipe : chef de projet, chargé de communication, assistant marketing",
+      "Plan marketing annuel et budget associé, avec la direction",
+      "Stratégie digitale : nouveau site cheops.fr sous Drupal, réseaux sociaux, campagnes digitales, outil d'évaluation pour générer des leads qualifiés",
+      "Partenariats stratégiques : HPE, Dell EMC, Avaya, NetApp, Citrix, VMware, Veeam, Microsoft",
+      "Événements pour les 14 agences : séminaires, salons, afterworks, webinars, et le Kick Off 2018 pour 400 salariés et partenaires",
+      "Inauguration de l'extension du siège à Canéjan, plus de 500 invités"
+    ],
+    "tirages": ["tirage-cheops"],
+    "planches": ["planches/cheopstechnology-lauravitrac", "planches/cheopstechnology-lauravitrac-2", "planches/poste"]
+  },
+  {
+    "id": "bayern-automobiles", "type": "marketing", "client": "BMW · MINI Bayern Automobiles", "logo": "logos/bmw-mini-bayern-automobiles",
+    "annees": "2015 – 2017", "lieu": "Mérignac et La Teste-de-Buch (33)", "role": "Responsable marketing et qualité",
+    "resume": "Les concessions BMW, BMW M, BMW i et MINI du groupe PGA Motors (aujourd'hui Emil Frey).",
+    "missions": [
+      "Plan marketing annuel de chaque service et pilotage du plan de communication",
+      "Budgets, fournisseurs et prestataires",
+      "Mesure de l'impact avec les équipes commerciales : objectifs, indicateurs, reportings mensuels",
+      "Événements : lancement de la MINI Clubman (600 personnes), BMW Série 5 et MINI Countryman (750 personnes), BMW Golf Cup, journées d'essais sur circuit",
+      "Partenariats : Girondins de Bordeaux, Union Bordeaux Bègles, Pin Galant, Festival du film de Pauillac",
+      "Politique qualité et suivi de la conformité des services"
+    ],
+    "tirages": ["tirage-mini", "tirage-bmw-chateau"],
+    "planches": ["planches/bayernautomobiles-lauravitrac", "planches/bayernautomobiles-lauravitrac-2"]
+  }
+]

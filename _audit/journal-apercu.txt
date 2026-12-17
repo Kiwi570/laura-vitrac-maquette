@@ -1,0 +1,19 @@
+Aperçu de / · dossier /home/claude/projet/laura-vitrac-maquette/_audit/apercu
+  ordinateur : intro 2.9 s, défilement 11.7 s, voile vers /realisations · accueil-ordinateur.mp4 (1920 Ko)
+  telephone : intro 2.8 s, défilement 20 s, voile vers /realisations · accueil-telephone.mp4 (1077 Ko)
+  planche.jpg (avec la vitrine en tête)
+  ordinateur : premier écran, 10 % bouge seul en 2 s, 0 % réagit à la souris
+  telephone : premier écran, 14 % bouge seul en 2 s
+  ordinateur : au milieu du moment, 33 % de l’écran change tout seul en 2 s, 35 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  ordinateur : le moment occupe 99 % de l’écran, scène de 1 écran(s)
+  téléphone : au milieu du moment, 42 % de l’écran change tout seul en 2 s, 58 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  téléphone : le moment occupe 100 % de l’écran, scène de 1 écran(s)
+  petit téléphone (320×568) : au milieu du moment, 38 % de l’écran change tout seul en 2 s, 61 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  petit téléphone (320×568) : le moment occupe 100 % de l’écran, scène de 1,1 écran(s)
+  ordinateur : accueil de 8.2 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 15
+  telephone : accueil de 9.5 écrans de défilement, scènes épinglées comprises · A REGARDER : 1 écran(s) presque vide(s) sur 16, à 76 % de la page
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  ordinateur : sur le moment, le film s’arrête, balaie au pointeur, touche 2 bouton(s) (Tirage suivant · Retourner le tirage : Château ), puis attend 4 s
+  telephone : sur le moment, le film s’arrête, balaie au doigt, touche 3 bouton(s) (Retourner le tirage : Caviar d · Tirage suivant · Retourner le tirage : Château ), puis attend 4 s
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? avance-t-il comme la direction l’annonce (au défilement, à la main ou tout seul) ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

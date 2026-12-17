@@ -1,0 +1,6 @@
+[
+  { "id": "isic", "nom": "Université Bordeaux Montaigne · ISIC", "logo": "logos/universite-bordeaux-montaigne-isic", "depuis": "Depuis 2022", "statut": "Chargée d'enseignement", "niveau": "Licence 3 des sciences de l'information et de la communication", "matieres": ["Prise de parole en public et communication orale", "Cours magistraux en amphithéâtre et travaux dirigés", "129 heures de septembre à décembre, 150 étudiants par an"] },
+  { "id": "iseg", "nom": "ISEG · marketing, communication, digital", "logo": "logos/iseg-ecole-marketing-communication", "depuis": "Depuis 2021", "statut": "Intervenante professionnelle", "niveau": "Du Bachelor 1 au Master 2", "matieres": ["Outils de veille, performance marketing", "Planning stratégique, prospective", "Coach des business games, project weeks et workshops"] },
+  { "id": "diderot", "nom": "Campus Diderot Education", "logo": "logos/diderot-education-ecoles-egpn", "depuis": "", "statut": "Intervenante", "niveau": "Bachelor et Master", "matieres": ["Communication et marketing", "Développement personnel et professionnel"] },
+  { "id": "euridis", "nom": "Euridis Business School", "logo": "logos/euridis-business-school-ecole", "depuis": "", "statut": "Intervenante", "niveau": "BTS NDRC et CCST", "matieres": ["Blocs 3 : relation client et développement de réseau"] }
+]
